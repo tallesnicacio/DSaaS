@@ -1,0 +1,36 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: dsaas-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dsaas
+      POSTGRES_PASSWORD: dsaas_password
+      POSTGRES_DB: dsaas_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - dsaas-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: dsaas-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - dsaas-network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  dsaas-network:
+    driver: bridge
