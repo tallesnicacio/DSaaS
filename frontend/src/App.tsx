@@ -5,6 +5,7 @@ import Layout from './components/Layout';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Dashboard from './pages/Dashboard';
+import Orders from './pages/Orders';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -83,10 +84,7 @@ function App() {
               element={
                 <PrivateRoute>
                   <Layout>
-                    <div className="text-center py-20">
-                      <h2 className="text-2xl font-bold text-gray-800 mb-4">Página de Pedidos</h2>
-                      <p className="text-gray-600">Em desenvolvimento...</p>
-                    </div>
+                    <Orders />
                   </Layout>
                 </PrivateRoute>
               }
