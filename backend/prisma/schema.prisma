@@ -17,10 +17,25 @@ model User {
   name      String
   role      Role     @default(USER)
   active    Boolean  @default(true)
+
+  // Link to supplier if role is SUPPLIER
+  supplierId  String?  @unique
+
+  // Store-specific fields (for STORE role)
+  storeName       String?
+  phone           String?
+  whatsapp        String?
+  document        String?
+  address         String?
+  city            String?
+  state           String?
+  zipCode         String?
+
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  orders Order[]
+  supplier  Supplier? @relation(fields: [supplierId], references: [id])
+  orders    Order[]
 
   @@map("users")
 }
@@ -28,6 +43,8 @@ model User {
 enum Role {
   ADMIN
   USER
+  SUPPLIER  // Fornecedor
+  STORE     // Loja/Cliente final
 }
 
 model Supplier {
@@ -42,6 +59,7 @@ model Supplier {
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 
+  user     User?     @relation
   products Product[]
   orders   Order[]
 
@@ -59,11 +77,16 @@ model Product {
   imageUrl    String?
   active      Boolean  @default(true)
   supplierId  String
+
+  // Variation options
+  hasVariations Boolean  @default(false)  // Se tem variações (cores/tamanhos)
+
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 
-  supplier   Supplier    @relation(fields: [supplierId], references: [id], onDelete: Cascade)
-  orderItems OrderItem[]
+  supplier    Supplier           @relation(fields: [supplierId], references: [id], onDelete: Cascade)
+  orderItems  OrderItem[]
+  variations  ProductVariation[]
 
   @@map("products")
 }
@@ -125,10 +148,36 @@ model OrderItem {
   productId String
   quantity  Int
   price     Decimal  @db.Decimal(10, 2)
+
+  // Variation details
+  variationId String?
+  color       String?  // Cor selecionada
+  size        String?  // Tamanho selecionado
+
   createdAt DateTime @default(now())
 
-  order   Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
-  product Product @relation(fields: [productId], references: [id])
+  order     Order              @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product   Product            @relation(fields: [productId], references: [id])
+  variation ProductVariation?  @relation(fields: [variationId], references: [id])
 
   @@map("order_items")
+}
+
+model ProductVariation {
+  id        String   @id @default(uuid())
+  productId String
+  color     String?  // Cor (ex: "Azul", "Vermelho")
+  size      String?  // Tamanho (ex: "P", "M", "G", "GG", "2", "4", "6")
+  sku       String   @unique  // SKU específico da variação
+  stock     Int      @default(0)
+  imageUrl  String?  // Imagem específica da variação (opcional)
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  product    Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
+  orderItems OrderItem[]
+
+  @@unique([productId, color, size])
+  @@map("product_variations")
 }

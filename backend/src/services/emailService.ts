@@ -6,7 +6,7 @@ export const sendEmail = async (
 ): Promise<void> => {
   try {
     const nodemailer = await import('nodemailer');
-    const transporter = nodemailer.default.createTransporter({
+    const transporter = nodemailer.default.createTransport({
       host: process.env.SMTP_HOST,
       port: Number(process.env.SMTP_PORT) || 587,
       secure: false,

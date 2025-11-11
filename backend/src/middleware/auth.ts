@@ -51,3 +51,33 @@ export const requireAdmin = (
   }
   next();
 };
+
+export const requireSupplier = (
+  req: Request,
+  res: Response,
+  next: NextFunction
+): void => {
+  if (req.user?.role !== 'SUPPLIER') {
+    res.status(403).json({ error: 'Acesso negado. Requer privilégios de fornecedor' });
+    return;
+  }
+
+  if (!req.user.supplierId) {
+    res.status(403).json({ error: 'Usuário fornecedor sem supplier associado' });
+    return;
+  }
+
+  next();
+};
+
+export const requireAdminOrSupplier = (
+  req: Request,
+  res: Response,
+  next: NextFunction
+): void => {
+  if (req.user?.role !== 'ADMIN' && req.user?.role !== 'SUPPLIER') {
+    res.status(403).json({ error: 'Acesso negado' });
+    return;
+  }
+  next();
+};

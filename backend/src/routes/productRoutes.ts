@@ -7,6 +7,7 @@ import {
   deleteProduct,
 } from '../controllers/productController';
 import { authenticate } from '../middleware/auth';
+import { upload } from '../middleware/upload';
 import { body } from 'express-validator';
 
 const router = Router();
@@ -16,6 +17,21 @@ router.use(authenticate);
 
 router.get('/', getProducts);
 router.get('/:id', getProductById);
+
+// Image upload route
+router.post('/upload', upload.single('image'), (req, res) => {
+  try {
+    if (!req.file) {
+      res.status(400).json({ error: 'Nenhuma imagem foi enviada' });
+      return;
+    }
+
+    const imageUrl = `/uploads/${req.file.filename}`;
+    res.json({ imageUrl });
+  } catch (error) {
+    res.status(500).json({ error: 'Erro ao fazer upload da imagem' });
+  }
+});
 
 router.post(
   '/',

@@ -1,8 +1,12 @@
 import { useState } from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
+import toast from 'react-hot-toast';
 import api from '../api/axios';
 import { Order, OrderStatus } from '../types';
 import NewOrderForm from '../components/NewOrderForm';
+import ConfirmModal from '../components/ConfirmModal';
+import { TableRowSkeleton } from '../components/SkeletonLoader';
+import { exportOrdersToPDF, exportOrdersToExcel } from '../utils/reportExport';
 import {
   Plus,
   Eye,
@@ -10,14 +14,22 @@ import {
   Send,
   XCircle,
   Filter,
-  Search
+  Search,
+  FileText,
+  Download
 } from 'lucide-react';
 
 export default function Orders() {
   const queryClient = useQueryClient();
   const [selectedOrder, setSelectedOrder] = useState<Order | null>(null);
   const [showNewOrder, setShowNewOrder] = useState(false);
+  const [showSendModal, setShowSendModal] = useState(false);
+  const [orderToSend, setOrderToSend] = useState<Order | null>(null);
+  const [showCancelModal, setShowCancelModal] = useState(false);
+  const [orderToCancel, setOrderToCancel] = useState<Order | null>(null);
   const [statusFilter, setStatusFilter] = useState<OrderStatus | 'ALL'>('ALL');
+  const [supplierFilter, setSupplierFilter] = useState<string>('ALL');
+  const [dateFilter, setDateFilter] = useState<string>('');
   const [searchTerm, setSearchTerm] = useState('');
 
   // Fetch orders
@@ -30,15 +42,24 @@ export default function Orders() {
     },
   });
 
+  // Fetch suppliers for filter
+  const { data: suppliers } = useQuery({
+    queryKey: ['suppliers'],
+    queryFn: async () => {
+      const response = await api.get('/suppliers');
+      return response.data;
+    },
+  });
+
   // Approve order mutation
   const approveMutation = useMutation({
     mutationFn: (orderId: string) => api.post(`/orders/${orderId}/approve`),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['orders'] });
-      alert('Pedido aprovado com sucesso!');
+      toast.success('Pedido aprovado com sucesso!');
     },
     onError: () => {
-      alert('Erro ao aprovar pedido');
+      toast.error('Erro ao aprovar pedido');
     },
   });
 
@@ -48,10 +69,10 @@ export default function Orders() {
       api.post(`/orders/${orderId}/send`, { method }),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['orders'] });
-      alert('Pedido enviado ao fornecedor!');
+      toast.success('Pedido enviado ao fornecedor!');
     },
     onError: (error: any) => {
-      alert(error.response?.data?.error || 'Erro ao enviar pedido');
+      toast.error(error.response?.data?.error || 'Erro ao enviar pedido');
     },
   });
 
@@ -61,7 +82,10 @@ export default function Orders() {
       api.put(`/orders/${orderId}`, data),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['orders'] });
-      alert('Pedido atualizado!');
+      toast.success('Pedido atualizado!');
+    },
+    onError: () => {
+      toast.error('Erro ao atualizar pedido');
     },
   });
 
@@ -95,7 +119,14 @@ export default function Orders() {
     const matchesSearch =
       order.orderNumber.toLowerCase().includes(searchTerm.toLowerCase()) ||
       order.customerName.toLowerCase().includes(searchTerm.toLowerCase());
-    return matchesSearch;
+
+    const matchesSupplier =
+      supplierFilter === 'ALL' || order.supplierId === supplierFilter;
+
+    const matchesDate = !dateFilter ||
+      new Date(order.createdAt).toISOString().split('T')[0] === dateFilter;
+
+    return matchesSearch && matchesSupplier && matchesDate;
   });
 
   const handleSendToSupplier = (orderId: string, method: 'email' | 'whatsapp' | 'pdf') => {
@@ -106,11 +137,60 @@ export default function Orders() {
 
   if (isLoading) {
     return (
-      <div className="flex items-center justify-center h-64">
-        <div className="text-lg text-gray-600">Carregando pedidos...</div>
+      <div>
+        <div className="flex justify-between items-center mb-8">
+          <div>
+            <h1 className="text-3xl font-bold text-gray-800">Pedidos</h1>
+            <p className="text-gray-600 mt-1">Gerencie todos os pedidos do sistema</p>
+          </div>
+        </div>
+        <div className="bg-white rounded-lg shadow">
+          <table className="w-full">
+            <thead className="bg-gray-50 border-b">
+              <tr>
+                <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">Número</th>
+                <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">Cliente</th>
+                <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">Fornecedor</th>
+                <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">Status</th>
+                <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">Total</th>
+                <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">Data</th>
+                <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">Ações</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[...Array(5)].map((_, i) => <TableRowSkeleton key={i} />)}
+            </tbody>
+          </table>
+        </div>
       </div>
     );
   }
+
+  const handleExportPDF = () => {
+    if (!filteredOrders || !suppliers) {
+      toast.error('Não há dados para exportar');
+      return;
+    }
+    try {
+      exportOrdersToPDF(filteredOrders, suppliers);
+      toast.success('Relatório PDF gerado com sucesso!');
+    } catch (error) {
+      toast.error('Erro ao gerar relatório PDF');
+    }
+  };
+
+  const handleExportExcel = () => {
+    if (!filteredOrders || !suppliers) {
+      toast.error('Não há dados para exportar');
+      return;
+    }
+    try {
+      exportOrdersToExcel(filteredOrders, suppliers);
+      toast.success('Relatório Excel gerado com sucesso!');
+    } catch (error) {
+      toast.error('Erro ao gerar relatório Excel');
+    }
+  };
 
   return (
     <div>
@@ -121,20 +201,45 @@ export default function Orders() {
             Gerencie todos os pedidos do sistema
           </p>
         </div>
-        <button
-          onClick={() => setShowNewOrder(true)}
-          className="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"
-        >
-          <Plus className="w-5 h-5" />
-          Novo Pedido
-        </button>
+        <div className="flex gap-3">
+          {/* Export Dropdown */}
+          <div className="relative group">
+            <button className="flex items-center gap-2 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+              <Download className="w-5 h-5" />
+              Exportar
+            </button>
+            <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-gray-200 hidden group-hover:block z-10">
+              <button
+                onClick={handleExportPDF}
+                className="w-full text-left px-4 py-2 hover:bg-gray-50 flex items-center gap-2 text-gray-700 rounded-t-lg"
+              >
+                <FileText className="w-4 h-4" />
+                Exportar PDF
+              </button>
+              <button
+                onClick={handleExportExcel}
+                className="w-full text-left px-4 py-2 hover:bg-gray-50 flex items-center gap-2 text-gray-700 rounded-b-lg"
+              >
+                <FileText className="w-4 h-4" />
+                Exportar Excel
+              </button>
+            </div>
+          </div>
+          <button
+            onClick={() => setShowNewOrder(true)}
+            className="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"
+          >
+            <Plus className="w-5 h-5" />
+            Novo Pedido
+          </button>
+        </div>
       </div>
 
       {/* Filters */}
       <div className="bg-white rounded-lg shadow p-4 mb-6">
-        <div className="flex flex-col md:flex-row gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           {/* Search */}
-          <div className="flex-1">
+          <div className="lg:col-span-2">
             <div className="relative">
               <Search className="w-5 h-5 absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" />
               <input
@@ -148,12 +253,11 @@ export default function Orders() {
           </div>
 
           {/* Status Filter */}
-          <div className="flex items-center gap-2">
-            <Filter className="w-5 h-5 text-gray-600" />
+          <div>
             <select
               value={statusFilter}
               onChange={(e) => setStatusFilter(e.target.value as OrderStatus | 'ALL')}
-              className="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
             >
               <option value="ALL">Todos os Status</option>
               <option value="PENDING">Pendente</option>
@@ -164,6 +268,42 @@ export default function Orders() {
               <option value="DELIVERED">Entregue</option>
               <option value="CANCELLED">Cancelado</option>
             </select>
+          </div>
+
+          {/* Supplier Filter */}
+          <div>
+            <select
+              value={supplierFilter}
+              onChange={(e) => setSupplierFilter(e.target.value)}
+              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+            >
+              <option value="ALL">Todos os Fornecedores</option>
+              {suppliers?.map((supplier: any) => (
+                <option key={supplier.id} value={supplier.id}>
+                  {supplier.name}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+
+        {/* Date Filter */}
+        <div className="mt-4">
+          <div className="flex items-center gap-2">
+            <input
+              type="date"
+              value={dateFilter}
+              onChange={(e) => setDateFilter(e.target.value)}
+              className="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+            />
+            {dateFilter && (
+              <button
+                onClick={() => setDateFilter('')}
+                className="px-3 py-2 text-sm text-gray-600 hover:text-gray-800"
+              >
+                Limpar data
+              </button>
+            )}
           </div>
         </div>
       </div>
@@ -257,10 +397,8 @@ export default function Orders() {
                         {order.status === 'APPROVED' && (
                           <button
                             onClick={() => {
-                              const method = prompt('Enviar via: email, whatsapp ou pdf?');
-                              if (method && ['email', 'whatsapp', 'pdf'].includes(method)) {
-                                handleSendToSupplier(order.id, method as any);
-                              }
+                              setOrderToSend(order);
+                              setShowSendModal(true);
                             }}
                             className="p-1 text-purple-600 hover:text-purple-700"
                             title="Enviar ao fornecedor"
@@ -272,12 +410,8 @@ export default function Orders() {
                         {['PENDING', 'APPROVED'].includes(order.status) && (
                           <button
                             onClick={() => {
-                              if (confirm('Confirma cancelamento do pedido?')) {
-                                updateMutation.mutate({
-                                  orderId: order.id,
-                                  data: { status: 'CANCELLED' }
-                                });
-                              }
+                              setOrderToCancel(order);
+                              setShowCancelModal(true);
                             }}
                             className="p-1 text-red-600 hover:text-red-700"
                             title="Cancelar"
@@ -294,6 +428,46 @@ export default function Orders() {
           </div>
         )}
       </div>
+
+      {/* Cancel Order Confirmation Modal */}
+      <ConfirmModal
+        isOpen={showCancelModal}
+        onClose={() => {
+          setShowCancelModal(false);
+          setOrderToCancel(null);
+        }}
+        onConfirm={() => {
+          if (orderToCancel) {
+            updateMutation.mutate({
+              orderId: orderToCancel.id,
+              data: { status: 'CANCELLED' }
+            });
+          }
+          setShowCancelModal(false);
+          setOrderToCancel(null);
+        }}
+        title="Cancelar Pedido"
+        message={`Tem certeza que deseja cancelar o pedido #${orderToCancel?.orderNumber}? Esta ação não pode ser desfeita.`}
+        confirmText="Cancelar Pedido"
+        type="danger"
+        isLoading={updateMutation.isPending}
+      />
+
+      {/* Send to Supplier Modal */}
+      {showSendModal && orderToSend && (
+        <SendToSupplierModal
+          order={orderToSend}
+          onClose={() => {
+            setShowSendModal(false);
+            setOrderToSend(null);
+          }}
+          onSend={(method) => {
+            handleSendToSupplier(orderToSend.id, method);
+            setShowSendModal(false);
+            setOrderToSend(null);
+          }}
+        />
+      )}
 
       {/* Order Details Modal */}
       {selectedOrder && (
@@ -321,6 +495,126 @@ export default function Orders() {
   );
 }
 
+// Send to Supplier Modal Component
+function SendToSupplierModal({
+  order,
+  onClose,
+  onSend
+}: {
+  order: Order;
+  onClose: () => void;
+  onSend: (method: 'email' | 'whatsapp' | 'pdf') => void;
+}) {
+  const [selectedMethod, setSelectedMethod] = useState<'email' | 'whatsapp' | 'pdf'>('email');
+
+  return (
+    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50">
+      <div className="bg-white rounded-lg max-w-md w-full">
+        <div className="p-6 border-b">
+          <h2 className="text-xl font-bold text-gray-800">
+            Enviar Pedido ao Fornecedor
+          </h2>
+          <p className="text-sm text-gray-600 mt-1">
+            Pedido #{order.orderNumber}
+          </p>
+        </div>
+
+        <div className="p-6 space-y-4">
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-3">
+              Selecione o método de envio:
+            </label>
+            <div className="space-y-3">
+              <label className="flex items-center p-4 border rounded-lg cursor-pointer hover:bg-gray-50">
+                <input
+                  type="radio"
+                  name="method"
+                  value="email"
+                  checked={selectedMethod === 'email'}
+                  onChange={(e) => setSelectedMethod(e.target.value as 'email')}
+                  className="mr-3"
+                />
+                <div className="flex-1">
+                  <div className="font-medium">Email</div>
+                  <div className="text-sm text-gray-600">
+                    Enviar pedido por email para o fornecedor
+                  </div>
+                </div>
+              </label>
+
+              <label className="flex items-center p-4 border rounded-lg cursor-pointer hover:bg-gray-50">
+                <input
+                  type="radio"
+                  name="method"
+                  value="whatsapp"
+                  checked={selectedMethod === 'whatsapp'}
+                  onChange={(e) => setSelectedMethod(e.target.value as 'whatsapp')}
+                  className="mr-3"
+                />
+                <div className="flex-1">
+                  <div className="font-medium">WhatsApp</div>
+                  <div className="text-sm text-gray-600">
+                    Enviar pedido via WhatsApp
+                  </div>
+                </div>
+              </label>
+
+              <label className="flex items-center p-4 border rounded-lg cursor-pointer hover:bg-gray-50">
+                <input
+                  type="radio"
+                  name="method"
+                  value="pdf"
+                  checked={selectedMethod === 'pdf'}
+                  onChange={(e) => setSelectedMethod(e.target.value as 'pdf')}
+                  className="mr-3"
+                />
+                <div className="flex-1">
+                  <div className="font-medium">Baixar PDF</div>
+                  <div className="text-sm text-gray-600">
+                    Gerar e baixar PDF do pedido
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div className="bg-blue-50 p-4 rounded-lg">
+            <p className="text-sm text-blue-800">
+              <strong>Fornecedor:</strong> {order.supplier?.name}
+            </p>
+            {order.supplier?.email && selectedMethod === 'email' && (
+              <p className="text-sm text-blue-800 mt-1">
+                <strong>Email:</strong> {order.supplier.email}
+              </p>
+            )}
+            {order.supplier?.whatsapp && selectedMethod === 'whatsapp' && (
+              <p className="text-sm text-blue-800 mt-1">
+                <strong>WhatsApp:</strong> {order.supplier.whatsapp}
+              </p>
+            )}
+          </div>
+        </div>
+
+        <div className="p-6 border-t flex justify-end gap-3">
+          <button
+            onClick={onClose}
+            className="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50"
+          >
+            Cancelar
+          </button>
+          <button
+            onClick={() => onSend(selectedMethod)}
+            className="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 flex items-center gap-2"
+          >
+            <Send className="w-4 h-4" />
+            Enviar
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 // Order Details Modal Component
 function OrderDetailsModal({
   order,
@@ -337,8 +631,11 @@ function OrderDetailsModal({
   const updateMutation = useMutation({
     mutationFn: (data: any) => api.put(`/orders/${order.id}`, data),
     onSuccess: () => {
-      alert('Pedido atualizado!');
+      toast.success('Pedido atualizado!');
       onUpdate();
+    },
+    onError: () => {
+      toast.error('Erro ao atualizar pedido');
     },
   });
 

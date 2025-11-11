@@ -18,6 +18,13 @@ export const getProducts = async (req: Request, res: Response): Promise<void> =>
             name: true,
           },
         },
+        variations: {
+          where: { active: true },
+          orderBy: [
+            { color: 'asc' },
+            { size: 'asc' },
+          ],
+        },
       },
       orderBy: { createdAt: 'desc' },
     });

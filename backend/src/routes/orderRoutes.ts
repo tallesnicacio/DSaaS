@@ -34,6 +34,9 @@ router.post(
 );
 
 router.put('/:id', updateOrder);
+router.patch('/:id/status', [
+  body('status').notEmpty().withMessage('Status é obrigatório'),
+], updateOrder);
 router.post('/:id/approve', approveOrder);
 router.post(
   '/:id/send',

@@ -11,6 +11,7 @@ import authRoutes from './routes/authRoutes';
 import supplierRoutes from './routes/supplierRoutes';
 import productRoutes from './routes/productRoutes';
 import orderRoutes from './routes/orderRoutes';
+import productVariationRoutes from './routes/productVariationRoutes';
 
 dotenv.config();
 
@@ -25,6 +26,9 @@ app.use(cors({
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+// Serve uploaded files
+app.use('/uploads', express.static('uploads'));
+
 // Routes
 app.get('/', (req, res) => {
   res.json({
@@ -38,6 +42,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/suppliers', supplierRoutes);
 app.use('/api/products', productRoutes);
 app.use('/api/orders', orderRoutes);
+app.use('/api/variations', productVariationRoutes);
 
 // Error handling
 app.use(errorHandler);

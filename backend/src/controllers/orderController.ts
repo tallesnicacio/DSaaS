@@ -5,10 +5,18 @@ import { notifySupplier } from '../services/notificationService';
 export const getOrders = async (req: Request, res: Response): Promise<void> => {
   try {
     const { status, supplierId } = req.query;
+    const user = req.user!;
 
     const where: any = {};
     if (status) where.status = status as string;
-    if (supplierId) where.supplierId = supplierId as string;
+
+    // If user is a supplier, only show their orders
+    if (user.role === 'SUPPLIER' && user.supplierId) {
+      where.supplierId = user.supplierId;
+    } else if (supplierId) {
+      // For admins, allow filtering by supplierId via query param
+      where.supplierId = supplierId as string;
+    }
 
     const orders = await prisma.order.findMany({
       where,
@@ -50,6 +58,7 @@ export const getOrders = async (req: Request, res: Response): Promise<void> => {
 export const getOrderById = async (req: Request, res: Response): Promise<void> => {
   try {
     const { id } = req.params;
+    const user = req.user!;
 
     const order = await prisma.order.findUnique({
       where: { id },
@@ -72,6 +81,12 @@ export const getOrderById = async (req: Request, res: Response): Promise<void> =
 
     if (!order) {
       res.status(404).json({ error: 'Pedido não encontrado' });
+      return;
+    }
+
+    // If user is a supplier, only allow access to their orders
+    if (user.role === 'SUPPLIER' && user.supplierId && order.supplierId !== user.supplierId) {
+      res.status(403).json({ error: 'Acesso negado a este pedido' });
       return;
     }
 

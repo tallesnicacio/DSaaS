@@ -29,6 +29,7 @@ export const register = async (req: Request, res: Response): Promise<void> => {
         email: true,
         name: true,
         role: true,
+        supplierId: true,
         createdAt: true,
       },
     });
@@ -75,6 +76,7 @@ export const login = async (req: Request, res: Response): Promise<void> => {
         email: user.email,
         name: user.name,
         role: user.role,
+        supplierId: user.supplierId,
       },
       token,
     });
@@ -92,6 +94,7 @@ export const getMe = async (req: Request, res: Response): Promise<void> => {
         email: true,
         name: true,
         role: true,
+        supplierId: true,
         active: true,
         createdAt: true,
       },

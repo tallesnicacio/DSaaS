@@ -6,7 +6,8 @@ import {
   Package,
   ShoppingCart,
   Users,
-  LogOut
+  LogOut,
+  Warehouse
 } from 'lucide-react';
 
 interface LayoutProps {
@@ -28,6 +29,7 @@ export default function Layout({ children }: LayoutProps) {
     { path: '/orders', label: 'Pedidos', icon: ShoppingCart },
     { path: '/products', label: 'Produtos', icon: Package },
     { path: '/suppliers', label: 'Fornecedores', icon: Users },
+    { path: '/supplier-portal', label: 'Portal do Fornecedor', icon: Warehouse },
   ];
 
   return (

@@ -1,11 +1,15 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { Toaster } from 'react-hot-toast';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
 import Layout from './components/Layout';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Dashboard from './pages/Dashboard';
 import Orders from './pages/Orders';
+import Products from './pages/Products';
+import Suppliers from './pages/Suppliers';
+import SupplierPortal from './pages/SupplierPortal';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -49,6 +53,30 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <BrowserRouter>
         <AuthProvider>
+          <Toaster
+            position="top-right"
+            toastOptions={{
+              duration: 4000,
+              style: {
+                background: '#363636',
+                color: '#fff',
+              },
+              success: {
+                duration: 3000,
+                iconTheme: {
+                  primary: '#10b981',
+                  secondary: '#fff',
+                },
+              },
+              error: {
+                duration: 4000,
+                iconTheme: {
+                  primary: '#ef4444',
+                  secondary: '#fff',
+                },
+              },
+            }}
+          />
           <Routes>
             {/* Public routes */}
             <Route
@@ -94,10 +122,7 @@ function App() {
               element={
                 <PrivateRoute>
                   <Layout>
-                    <div className="text-center py-20">
-                      <h2 className="text-2xl font-bold text-gray-800 mb-4">Página de Produtos</h2>
-                      <p className="text-gray-600">Em desenvolvimento...</p>
-                    </div>
+                    <Products />
                   </Layout>
                 </PrivateRoute>
               }
@@ -107,10 +132,17 @@ function App() {
               element={
                 <PrivateRoute>
                   <Layout>
-                    <div className="text-center py-20">
-                      <h2 className="text-2xl font-bold text-gray-800 mb-4">Página de Fornecedores</h2>
-                      <p className="text-gray-600">Em desenvolvimento...</p>
-                    </div>
+                    <Suppliers />
+                  </Layout>
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/supplier-portal"
+              element={
+                <PrivateRoute>
+                  <Layout>
+                    <SupplierPortal />
                   </Layout>
                 </PrivateRoute>
               }

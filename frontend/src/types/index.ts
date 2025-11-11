@@ -2,8 +2,9 @@ export interface User {
   id: string;
   email: string;
   name: string;
-  role: 'ADMIN' | 'USER';
+  role: 'ADMIN' | 'USER' | 'SUPPLIER' | 'STORE';
   active: boolean;
+  supplierId?: string;
   createdAt: string;
 }
 
@@ -31,10 +32,25 @@ export interface Product {
   imageUrl?: string;
   active: boolean;
   supplierId: string;
+  hasVariations: boolean;
   supplier?: {
     id: string;
     name: string;
   };
+  variations?: ProductVariation[];
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface ProductVariation {
+  id: string;
+  productId: string;
+  color?: string;
+  size?: string;
+  sku: string;
+  stock: number;
+  imageUrl?: string;
+  active: boolean;
   createdAt: string;
   updatedAt: string;
 }
@@ -54,6 +70,10 @@ export interface OrderItem {
   product: Product;
   quantity: number;
   price: number;
+  variationId?: string;
+  variation?: ProductVariation;
+  color?: string;
+  size?: string;
 }
 
 export interface Order {
@@ -81,6 +101,8 @@ export interface Order {
   supplier?: {
     id: string;
     name: string;
+    email?: string;
+    whatsapp?: string;
   };
   user?: {
     id: string;

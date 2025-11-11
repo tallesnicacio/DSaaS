@@ -1,13 +1,20 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { useQuery, useMutation } from '@tanstack/react-query';
+import toast from 'react-hot-toast';
 import api from '../api/axios';
-import { Product, Supplier } from '../types';
+import { Product, Supplier, ProductVariation } from '../types';
+import { FormInput, FormTextarea, FormSelect } from './FormInput';
+import { useFormValidation } from '../hooks/useFormValidation';
+import { orderSchema } from '../utils/validation';
 import { X, Plus, Trash2 } from 'lucide-react';
 
 interface OrderItem {
   productId: string;
   quantity: number;
   price: number;
+  variationId?: string;
+  color?: string;
+  size?: string;
 }
 
 interface NewOrderFormProps {
@@ -24,10 +31,12 @@ export default function NewOrderForm({ onClose, onSuccess }: NewOrderFormProps) 
   const [shippingCity, setShippingCity] = useState('');
   const [shippingState, setShippingState] = useState('');
   const [shippingZip, setShippingZip] = useState('');
-  const [shippingCountry, setShippingCountry] = useState('Brasil');
+  const [shippingCountry] = useState('Brasil');
   const [shipping, setShipping] = useState(0);
   const [notes, setNotes] = useState('');
   const [items, setItems] = useState<OrderItem[]>([]);
+
+  const { validate, validateField, touchField, getFieldError } = useFormValidation(orderSchema);
 
   // Fetch suppliers
   const { data: suppliers } = useQuery<Supplier[]>({
@@ -53,20 +62,20 @@ export default function NewOrderForm({ onClose, onSuccess }: NewOrderFormProps) 
   const createMutation = useMutation({
     mutationFn: (data: any) => api.post('/orders', data),
     onSuccess: () => {
-      alert('Pedido criado com sucesso!');
+      toast.success('Pedido criado com sucesso!');
       onSuccess();
     },
     onError: (error: any) => {
-      alert(error.response?.data?.error || 'Erro ao criar pedido');
+      toast.error(error.response?.data?.error || 'Erro ao criar pedido');
     },
   });
 
   const addItem = () => {
     if (!supplierId) {
-      alert('Selecione um fornecedor primeiro');
+      toast.error('Selecione um fornecedor primeiro');
       return;
     }
-    setItems([...items, { productId: '', quantity: 1, price: 0 }]);
+    setItems([...items, { productId: '', quantity: 1, price: 0, variationId: '', color: '', size: '' }]);
   };
 
   const removeItem = (index: number) => {
@@ -82,6 +91,20 @@ export default function NewOrderForm({ onClose, onSuccess }: NewOrderFormProps) 
       const product = products?.find(p => p.id === value);
       if (product) {
         newItems[index].price = Number(product.price);
+        // Reset variation fields when product changes
+        newItems[index].variationId = '';
+        newItems[index].color = '';
+        newItems[index].size = '';
+      }
+    }
+
+    // Auto-fill variation details when variation is selected
+    if (field === 'variationId' && value) {
+      const product = products?.find(p => p.id === newItems[index].productId);
+      const variation = product?.variations?.find((v: ProductVariation) => v.id === value);
+      if (variation) {
+        newItems[index].color = variation.color || '';
+        newItems[index].size = variation.size || '';
       }
     }
 
@@ -96,22 +119,65 @@ export default function NewOrderForm({ onClose, onSuccess }: NewOrderFormProps) 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!supplierId) {
-      alert('Selecione um fornecedor');
-      return;
-    }
-
-    if (items.length === 0) {
-      alert('Adicione pelo menos um item ao pedido');
-      return;
-    }
-
-    if (!customerName || !shippingStreet || !shippingCity || !shippingState || !shippingZip) {
-      alert('Preencha todos os campos obrigatórios');
-      return;
-    }
-
     const orderData = {
+      supplierId,
+      customerName,
+      customerEmail,
+      customerPhone,
+      shippingStreet,
+      shippingCity,
+      shippingState: shippingState.toUpperCase(),
+      shippingZip,
+      shippingCountry,
+      items,
+      shipping,
+      notes,
+    };
+
+    // Validate form data
+    const validationResult = validate(orderData);
+    if (!validationResult.success) {
+      toast.error('Por favor, corrija os erros no formulário');
+      return;
+    }
+
+    createMutation.mutate(validationResult.data);
+  };
+
+  const handleFieldChange = (field: string, value: any) => {
+    // Update the specific field
+    switch (field) {
+      case 'customerName':
+        setCustomerName(value);
+        break;
+      case 'customerEmail':
+        setCustomerEmail(value);
+        break;
+      case 'customerPhone':
+        setCustomerPhone(value);
+        break;
+      case 'shippingStreet':
+        setShippingStreet(value);
+        break;
+      case 'shippingCity':
+        setShippingCity(value);
+        break;
+      case 'shippingState':
+        setShippingState(value);
+        break;
+      case 'shippingZip':
+        setShippingZip(value);
+        break;
+      case 'shipping':
+        setShipping(value);
+        break;
+      case 'notes':
+        setNotes(value);
+        break;
+    }
+
+    // Validate field
+    const currentData = {
       supplierId,
       customerName,
       customerEmail,
@@ -124,9 +190,13 @@ export default function NewOrderForm({ onClose, onSuccess }: NewOrderFormProps) 
       items,
       shipping,
       notes,
+      [field]: value,
     };
+    validateField(field, value, currentData);
+  };
 
-    createMutation.mutate(orderData);
+  const handleFieldBlur = (field: string) => {
+    touchField(field);
   };
 
   return (
@@ -175,43 +245,34 @@ export default function NewOrderForm({ onClose, onSuccess }: NewOrderFormProps) 
             <div>
               <h3 className="font-semibold text-gray-800 mb-3">Informações do Cliente</h3>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Nome *
-                  </label>
-                  <input
-                    type="text"
-                    value={customerName}
-                    onChange={(e) => setCustomerName(e.target.value)}
-                    required
-                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-                    placeholder="Nome do cliente"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Email
-                  </label>
-                  <input
-                    type="email"
-                    value={customerEmail}
-                    onChange={(e) => setCustomerEmail(e.target.value)}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-                    placeholder="email@example.com"
-                  />
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Telefone
-                  </label>
-                  <input
-                    type="tel"
-                    value={customerPhone}
-                    onChange={(e) => setCustomerPhone(e.target.value)}
-                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-                    placeholder="(11) 98765-4321"
-                  />
-                </div>
+                <FormInput
+                  label="Nome"
+                  type="text"
+                  required
+                  value={customerName}
+                  onChange={(e) => handleFieldChange('customerName', e.target.value)}
+                  onBlur={() => handleFieldBlur('customerName')}
+                  error={getFieldError('customerName')}
+                  placeholder="Nome do cliente"
+                />
+                <FormInput
+                  label="Email"
+                  type="email"
+                  value={customerEmail}
+                  onChange={(e) => handleFieldChange('customerEmail', e.target.value)}
+                  onBlur={() => handleFieldBlur('customerEmail')}
+                  error={getFieldError('customerEmail')}
+                  placeholder="email@example.com"
+                />
+                <FormInput
+                  label="Telefone"
+                  type="tel"
+                  value={customerPhone}
+                  onChange={(e) => handleFieldChange('customerPhone', e.target.value)}
+                  onBlur={() => handleFieldBlur('customerPhone')}
+                  error={getFieldError('customerPhone')}
+                  placeholder="(11) 98765-4321"
+                />
               </div>
             </div>
 
@@ -219,60 +280,49 @@ export default function NewOrderForm({ onClose, onSuccess }: NewOrderFormProps) 
             <div>
               <h3 className="font-semibold text-gray-800 mb-3">Endereço de Entrega</h3>
               <div className="grid grid-cols-1 gap-4">
-                <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Rua/Avenida *
-                  </label>
-                  <input
-                    type="text"
-                    value={shippingStreet}
-                    onChange={(e) => setShippingStreet(e.target.value)}
-                    required
-                    className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-                    placeholder="Rua Exemplo, 123"
-                  />
-                </div>
+                <FormInput
+                  label="Rua/Avenida"
+                  type="text"
+                  required
+                  value={shippingStreet}
+                  onChange={(e) => handleFieldChange('shippingStreet', e.target.value)}
+                  onBlur={() => handleFieldBlur('shippingStreet')}
+                  error={getFieldError('shippingStreet')}
+                  placeholder="Rua Exemplo, 123"
+                />
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      Cidade *
-                    </label>
-                    <input
-                      type="text"
-                      value={shippingCity}
-                      onChange={(e) => setShippingCity(e.target.value)}
-                      required
-                      className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-                      placeholder="São Paulo"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      Estado *
-                    </label>
-                    <input
-                      type="text"
-                      value={shippingState}
-                      onChange={(e) => setShippingState(e.target.value)}
-                      required
-                      maxLength={2}
-                      className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-                      placeholder="SP"
-                    />
-                  </div>
-                  <div>
-                    <label className="block text-sm font-medium text-gray-700 mb-2">
-                      CEP *
-                    </label>
-                    <input
-                      type="text"
-                      value={shippingZip}
-                      onChange={(e) => setShippingZip(e.target.value)}
-                      required
-                      className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-                      placeholder="01234-567"
-                    />
-                  </div>
+                  <FormInput
+                    label="Cidade"
+                    type="text"
+                    required
+                    value={shippingCity}
+                    onChange={(e) => handleFieldChange('shippingCity', e.target.value)}
+                    onBlur={() => handleFieldBlur('shippingCity')}
+                    error={getFieldError('shippingCity')}
+                    placeholder="São Paulo"
+                  />
+                  <FormInput
+                    label="Estado"
+                    type="text"
+                    required
+                    maxLength={2}
+                    value={shippingState}
+                    onChange={(e) => handleFieldChange('shippingState', e.target.value.toUpperCase())}
+                    onBlur={() => handleFieldBlur('shippingState')}
+                    error={getFieldError('shippingState')}
+                    placeholder="SP"
+                    helperText="2 letras (ex: SP)"
+                  />
+                  <FormInput
+                    label="CEP"
+                    type="text"
+                    required
+                    value={shippingZip}
+                    onChange={(e) => handleFieldChange('shippingZip', e.target.value)}
+                    onBlur={() => handleFieldBlur('shippingZip')}
+                    error={getFieldError('shippingZip')}
+                    placeholder="01234-567"
+                  />
                 </div>
               </div>
             </div>
@@ -301,55 +351,95 @@ export default function NewOrderForm({ onClose, onSuccess }: NewOrderFormProps) 
                 </div>
               ) : (
                 <div className="space-y-3">
-                  {items.map((item, index) => (
-                    <div key={index} className="flex gap-3 items-start bg-gray-50 p-3 rounded-lg">
-                      <div className="flex-1">
-                        <select
-                          value={item.productId}
-                          onChange={(e) => updateItem(index, 'productId', e.target.value)}
-                          required
-                          className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 text-sm"
-                        >
-                          <option value="">Selecione um produto</option>
-                          {products?.filter(p => p.active).map((product) => (
-                            <option key={product.id} value={product.id}>
-                              {product.name} - R$ {Number(product.price).toFixed(2)}
-                            </option>
-                          ))}
-                        </select>
+                  {items.map((item, index) => {
+                    const selectedProduct = products?.find(p => p.id === item.productId);
+                    const variations = selectedProduct?.variations || [];
+                    const hasVariations = selectedProduct?.hasVariations && variations.length > 0;
+
+                    return (
+                      <div key={index} className="bg-gray-50 p-3 rounded-lg">
+                        <div className="flex gap-3 items-start">
+                          <div className="flex-1">
+                            <select
+                              value={item.productId}
+                              onChange={(e) => updateItem(index, 'productId', e.target.value)}
+                              required
+                              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 text-sm"
+                            >
+                              <option value="">Selecione um produto</option>
+                              {products?.filter(p => p.active).map((product) => (
+                                <option key={product.id} value={product.id}>
+                                  {product.name} - R$ {Number(product.price).toFixed(2)}
+                                  {product.hasVariations ? ' (com variações)' : ''}
+                                </option>
+                              ))}
+                            </select>
+                          </div>
+                          <div className="w-24">
+                            <input
+                              type="number"
+                              min="1"
+                              value={item.quantity}
+                              onChange={(e) => updateItem(index, 'quantity', parseInt(e.target.value))}
+                              required
+                              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 text-sm"
+                              placeholder="Qtd"
+                            />
+                          </div>
+                          <div className="w-32">
+                            <input
+                              type="number"
+                              step="0.01"
+                              min="0"
+                              value={item.price}
+                              onChange={(e) => updateItem(index, 'price', parseFloat(e.target.value))}
+                              required
+                              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 text-sm"
+                              placeholder="Preço"
+                            />
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => removeItem(index)}
+                            className="p-2 text-red-600 hover:bg-red-50 rounded-lg"
+                          >
+                            <Trash2 className="w-5 h-5" />
+                          </button>
+                        </div>
+
+                        {/* Variations selector */}
+                        {hasVariations && item.productId && (
+                          <div className="mt-3 pl-3 border-l-2 border-purple-300">
+                            <label className="block text-xs font-medium text-gray-600 mb-1">
+                              Selecione a Variação:
+                            </label>
+                            <select
+                              value={item.variationId || ''}
+                              onChange={(e) => updateItem(index, 'variationId', e.target.value)}
+                              className="w-full px-3 py-2 border border-purple-300 rounded-lg focus:ring-2 focus:ring-purple-500 text-sm bg-white"
+                            >
+                              <option value="">Sem variação específica</option>
+                              {variations.map((variation: ProductVariation) => (
+                                <option key={variation.id} value={variation.id}>
+                                  {variation.color && `Cor: ${variation.color}`}
+                                  {variation.color && variation.size && ' | '}
+                                  {variation.size && `Tamanho: ${variation.size}`}
+                                  {' '}(SKU: {variation.sku})
+                                  {variation.stock <= 0 && ' - SEM ESTOQUE'}
+                                </option>
+                              ))}
+                            </select>
+                            {item.variationId && (
+                              <div className="text-xs text-gray-500 mt-1">
+                                {item.color && <span className="mr-2">Cor: {item.color}</span>}
+                                {item.size && <span>Tamanho: {item.size}</span>}
+                              </div>
+                            )}
+                          </div>
+                        )}
                       </div>
-                      <div className="w-24">
-                        <input
-                          type="number"
-                          min="1"
-                          value={item.quantity}
-                          onChange={(e) => updateItem(index, 'quantity', parseInt(e.target.value))}
-                          required
-                          className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 text-sm"
-                          placeholder="Qtd"
-                        />
-                      </div>
-                      <div className="w-32">
-                        <input
-                          type="number"
-                          step="0.01"
-                          min="0"
-                          value={item.price}
-                          onChange={(e) => updateItem(index, 'price', parseFloat(e.target.value))}
-                          required
-                          className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 text-sm"
-                          placeholder="Preço"
-                        />
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => removeItem(index)}
-                        className="p-2 text-red-600 hover:bg-red-50 rounded-lg"
-                      >
-                        <Trash2 className="w-5 h-5" />
-                      </button>
-                    </div>
-                  ))}
+                    );
+                  })}
                 </div>
               )}
             </div>
