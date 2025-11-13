@@ -62,40 +62,45 @@ export type OrderStatus =
   | 'PROCESSING'
   | 'SHIPPED'
   | 'DELIVERED'
-  | 'CANCELLED';
+  | 'CANCELLED'
+  | 'CANCELED';
 
 export interface OrderItem {
   id: string;
   productId: string;
   product: Product;
   quantity: number;
-  price: number;
+  unitPrice: number;
   variationId?: string;
   variation?: ProductVariation;
   color?: string;
   size?: string;
+  name?: string;
+  sku?: string;
+  colorOrPrint?: string;
 }
 
 export interface Order {
   id: string;
   orderNumber: string;
   status: OrderStatus;
-  userId: string;
-  supplierId: string;
+  userId?: string;
+  supplierId?: string;
   customerName: string;
   customerEmail?: string;
   customerPhone?: string;
-  shippingStreet: string;
-  shippingCity: string;
-  shippingState: string;
-  shippingZip: string;
-  shippingCountry: string;
+  deliveryType?: 'DELIVERY' | 'PICKUP';
+  shippingStreet?: string;
+  shippingCity?: string;
+  shippingState?: string;
+  shippingZip?: string;
+  shippingCountry?: string;
   subtotal: number;
   shipping: number;
   total: number;
   notes?: string;
   trackingCode?: string;
-  notificationSent: boolean;
+  notificationSent?: boolean;
   notifiedAt?: string;
   items: OrderItem[];
   supplier?: {

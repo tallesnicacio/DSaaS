@@ -24,9 +24,9 @@ export default function SupplierPortal() {
 
   // Fetch orders - API will automatically filter by supplier if user is a supplier
   const { data: orders, isLoading } = useQuery<Order[]>({
-    queryKey: ['orders'],
+    queryKey: ['supplier-orders'],
     queryFn: async () => {
-      const response = await api.get('/orders');
+      const response = await api.get('/supplier-portal/orders');
       return response.data;
     },
   });
@@ -80,6 +80,7 @@ export default function SupplierPortal() {
       SHIPPED: { bg: 'bg-green-100', text: 'text-green-800', label: 'Despachado' },
       DELIVERED: { bg: 'bg-gray-100', text: 'text-gray-800', label: 'Entregue' },
       CANCELLED: { bg: 'bg-red-100', text: 'text-red-800', label: 'Cancelado' },
+      CANCELED: { bg: 'bg-red-100', text: 'text-red-800', label: 'Cancelado' },
     };
 
     const badge = badges[status];
@@ -394,10 +395,10 @@ function OrderDetailModal({ order, onClose }: { order: Order; onClose: () => voi
                         {item.quantity}
                       </td>
                       <td className="py-3 px-4 text-sm text-right">
-                        R$ {Number(item.price).toFixed(2)}
+                        R$ {Number(item.unitPrice).toFixed(2)}
                       </td>
                       <td className="py-3 px-4 text-sm text-right font-medium">
-                        R$ {(Number(item.price) * item.quantity).toFixed(2)}
+                        R$ {(Number(item.unitPrice) * item.quantity).toFixed(2)}
                       </td>
                     </tr>
                   ))}

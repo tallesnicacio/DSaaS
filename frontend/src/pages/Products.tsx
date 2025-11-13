@@ -514,9 +514,12 @@ function ProductForm({
       imageUrl = uploadedUrl;
     }
 
+    // Convert empty string to null for database
+    const finalImageUrl = imageUrl && imageUrl.trim() !== '' ? imageUrl : null;
+
     saveMutation.mutate({
       ...validationResult.data,
-      imageUrl,
+      imageUrl: finalImageUrl,
     });
   };
 
@@ -554,13 +557,27 @@ function ProductForm({
               Imagem do Produto
             </label>
             <div className="flex items-center gap-4">
-              <div className="w-32 h-32 bg-gray-100 rounded-lg flex items-center justify-center overflow-hidden">
+              <div className="w-32 h-32 bg-gray-100 rounded-lg flex items-center justify-center overflow-hidden relative group">
                 {imagePreview ? (
-                  <img
-                    src={imagePreview}
-                    alt="Preview"
-                    className="w-full h-full object-cover"
-                  />
+                  <>
+                    <img
+                      src={imagePreview}
+                      alt="Preview"
+                      className="w-full h-full object-cover"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setImagePreview('');
+                        setImageFile(null);
+                        setFormData({ ...formData, imageUrl: '' });
+                      }}
+                      className="absolute inset-0 bg-black bg-opacity-50 text-white opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"
+                      title="Remover imagem"
+                    >
+                      <Trash2 className="w-6 h-6" />
+                    </button>
+                  </>
                 ) : (
                   <ImageIcon className="w-12 h-12 text-gray-300" />
                 )}
@@ -575,6 +592,20 @@ function ProductForm({
                 <p className="text-xs text-gray-500 mt-1">
                   PNG, JPG, GIF até 5MB
                 </p>
+                {imagePreview && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setImagePreview('');
+                      setImageFile(null);
+                      setFormData({ ...formData, imageUrl: '' });
+                    }}
+                    className="text-sm text-red-600 hover:text-red-700 mt-2 flex items-center gap-1"
+                  >
+                    <Trash2 className="w-4 h-4" />
+                    Remover imagem
+                  </button>
+                )}
               </div>
             </div>
           </div>

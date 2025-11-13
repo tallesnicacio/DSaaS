@@ -6,17 +6,16 @@ import { Order, OrderStatus } from '../types';
 import NewOrderForm from '../components/NewOrderForm';
 import ConfirmModal from '../components/ConfirmModal';
 import { TableRowSkeleton } from '../components/SkeletonLoader';
-import { exportOrdersToPDF, exportOrdersToExcel } from '../utils/reportExport';
 import {
   Plus,
   Eye,
   CheckCircle,
   Send,
   XCircle,
-  Filter,
   Search,
   FileText,
-  Download
+  Download,
+  Trash2
 } from 'lucide-react';
 
 export default function Orders() {
@@ -28,7 +27,6 @@ export default function Orders() {
   const [showCancelModal, setShowCancelModal] = useState(false);
   const [orderToCancel, setOrderToCancel] = useState<Order | null>(null);
   const [statusFilter, setStatusFilter] = useState<OrderStatus | 'ALL'>('ALL');
-  const [supplierFilter, setSupplierFilter] = useState<string>('ALL');
   const [dateFilter, setDateFilter] = useState<string>('');
   const [searchTerm, setSearchTerm] = useState('');
 
@@ -37,29 +35,21 @@ export default function Orders() {
     queryKey: ['orders', statusFilter],
     queryFn: async () => {
       const params = statusFilter !== 'ALL' ? `?status=${statusFilter}` : '';
-      const response = await api.get(`/orders${params}`);
+      const response = await api.get(`/admin/orders${params}`);
       return response.data;
     },
   });
 
-  // Fetch suppliers for filter
-  const { data: suppliers } = useQuery({
-    queryKey: ['suppliers'],
-    queryFn: async () => {
-      const response = await api.get('/suppliers');
-      return response.data;
-    },
-  });
 
   // Approve order mutation
   const approveMutation = useMutation({
-    mutationFn: (orderId: string) => api.post(`/orders/${orderId}/approve`),
+    mutationFn: (orderId: string) => api.post(`/admin/orders/${orderId}/approve`),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['orders'] });
-      toast.success('Pedido aprovado com sucesso!');
+      toast.success('Pedido aprovado com sucesso! Estoque atualizado.');
     },
-    onError: () => {
-      toast.error('Erro ao aprovar pedido');
+    onError: (error: any) => {
+      toast.error(error.response?.data?.error || 'Erro ao aprovar pedido');
     },
   });
 
@@ -76,16 +66,16 @@ export default function Orders() {
     },
   });
 
-  // Update order mutation
-  const updateMutation = useMutation({
-    mutationFn: ({ orderId, data }: { orderId: string; data: any }) =>
-      api.put(`/orders/${orderId}`, data),
+  // Cancel/Reject order mutation
+  const cancelMutation = useMutation({
+    mutationFn: ({ orderId, reason }: { orderId: string; reason?: string }) =>
+      api.post(`/admin/orders/${orderId}/reject`, { reason }),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ['orders'] });
-      toast.success('Pedido atualizado!');
+      toast.success('Pedido cancelado com sucesso! Estoque devolvido (se aplicável).');
     },
-    onError: () => {
-      toast.error('Erro ao atualizar pedido');
+    onError: (error: any) => {
+      toast.error(error.response?.data?.error || 'Erro ao cancelar pedido');
     },
   });
 
@@ -98,6 +88,7 @@ export default function Orders() {
       SHIPPED: 'bg-cyan-100 text-cyan-800',
       DELIVERED: 'bg-green-100 text-green-800',
       CANCELLED: 'bg-red-100 text-red-800',
+      CANCELED: 'bg-red-100 text-red-800',
     };
     return colors[status] || 'bg-gray-100 text-gray-800';
   };
@@ -111,6 +102,7 @@ export default function Orders() {
       SHIPPED: 'Enviado',
       DELIVERED: 'Entregue',
       CANCELLED: 'Cancelado',
+      CANCELED: 'Cancelado',
     };
     return labels[status] || status;
   };
@@ -120,13 +112,10 @@ export default function Orders() {
       order.orderNumber.toLowerCase().includes(searchTerm.toLowerCase()) ||
       order.customerName.toLowerCase().includes(searchTerm.toLowerCase());
 
-    const matchesSupplier =
-      supplierFilter === 'ALL' || order.supplierId === supplierFilter;
-
     const matchesDate = !dateFilter ||
       new Date(order.createdAt).toISOString().split('T')[0] === dateFilter;
 
-    return matchesSearch && matchesSupplier && matchesDate;
+    return matchesSearch && matchesDate;
   });
 
   const handleSendToSupplier = (orderId: string, method: 'email' | 'whatsapp' | 'pdf') => {
@@ -166,29 +155,102 @@ export default function Orders() {
     );
   }
 
-  const handleExportPDF = () => {
-    if (!filteredOrders || !suppliers) {
-      toast.error('Não há dados para exportar');
-      return;
-    }
+  const handleExportPDF = async () => {
     try {
-      exportOrdersToPDF(filteredOrders, suppliers);
+      const params = new URLSearchParams();
+      if (statusFilter !== 'ALL') params.append('status', statusFilter);
+
+      const token = localStorage.getItem('token');
+      const response = await fetch(
+        `${import.meta.env.VITE_API_URL}/admin/reports/orders/pdf?${params}`,
+        {
+          headers: {
+            'Authorization': `Bearer ${token}`,
+          },
+        }
+      );
+
+      if (!response.ok) throw new Error('Erro ao gerar PDF');
+
+      const blob = await response.blob();
+      const url = window.URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `relatorio-pedidos-${new Date().toISOString().split('T')[0]}.pdf`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      window.URL.revokeObjectURL(url);
+
       toast.success('Relatório PDF gerado com sucesso!');
     } catch (error) {
+      console.error('Erro ao exportar PDF:', error);
       toast.error('Erro ao gerar relatório PDF');
     }
   };
 
-  const handleExportExcel = () => {
-    if (!filteredOrders || !suppliers) {
-      toast.error('Não há dados para exportar');
-      return;
-    }
+  const handleExportCSV = async () => {
     try {
-      exportOrdersToExcel(filteredOrders, suppliers);
-      toast.success('Relatório Excel gerado com sucesso!');
+      const params = new URLSearchParams();
+      if (statusFilter !== 'ALL') params.append('status', statusFilter);
+
+      const token = localStorage.getItem('token');
+      const response = await fetch(
+        `${import.meta.env.VITE_API_URL}/admin/reports/orders/csv?${params}`,
+        {
+          headers: {
+            'Authorization': `Bearer ${token}`,
+          },
+        }
+      );
+
+      if (!response.ok) throw new Error('Erro ao gerar CSV');
+
+      const blob = await response.blob();
+      const url = window.URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `pedidos-${new Date().toISOString().split('T')[0]}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      window.URL.revokeObjectURL(url);
+
+      toast.success('Relatório CSV gerado com sucesso!');
     } catch (error) {
-      toast.error('Erro ao gerar relatório Excel');
+      console.error('Erro ao exportar CSV:', error);
+      toast.error('Erro ao gerar relatório CSV');
+    }
+  };
+
+  const handleExportSupplierQueue = async () => {
+    try {
+      const token = localStorage.getItem('token');
+      const response = await fetch(
+        `${import.meta.env.VITE_API_URL}/admin/reports/supplier-queue/pdf`,
+        {
+          headers: {
+            'Authorization': `Bearer ${token}`,
+          },
+        }
+      );
+
+      if (!response.ok) throw new Error('Erro ao gerar picking list');
+
+      const blob = await response.blob();
+      const url = window.URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `fila-fornecedores-${new Date().toISOString().split('T')[0]}.pdf`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      window.URL.revokeObjectURL(url);
+
+      toast.success('Picking List gerada com sucesso!');
+    } catch (error) {
+      console.error('Erro ao exportar picking list:', error);
+      toast.error('Erro ao gerar Picking List');
     }
   };
 
@@ -208,20 +270,36 @@ export default function Orders() {
               <Download className="w-5 h-5" />
               Exportar
             </button>
-            <div className="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-lg border border-gray-200 hidden group-hover:block z-10">
+            <div className="absolute right-0 mt-2 w-56 bg-white rounded-lg shadow-lg border border-gray-200 hidden group-hover:block z-10">
               <button
                 onClick={handleExportPDF}
-                className="w-full text-left px-4 py-2 hover:bg-gray-50 flex items-center gap-2 text-gray-700 rounded-t-lg"
+                className="w-full text-left px-4 py-3 hover:bg-gray-50 flex items-center gap-2 text-gray-700 border-b"
               >
-                <FileText className="w-4 h-4" />
-                Exportar PDF
+                <FileText className="w-4 h-4 text-red-500" />
+                <div>
+                  <div className="font-medium">Exportar PDF</div>
+                  <div className="text-xs text-gray-500">Relatório formatado</div>
+                </div>
               </button>
               <button
-                onClick={handleExportExcel}
-                className="w-full text-left px-4 py-2 hover:bg-gray-50 flex items-center gap-2 text-gray-700 rounded-b-lg"
+                onClick={handleExportCSV}
+                className="w-full text-left px-4 py-3 hover:bg-gray-50 flex items-center gap-2 text-gray-700 border-b"
               >
-                <FileText className="w-4 h-4" />
-                Exportar Excel
+                <FileText className="w-4 h-4 text-green-500" />
+                <div>
+                  <div className="font-medium">Exportar CSV</div>
+                  <div className="text-xs text-gray-500">Dados em planilha</div>
+                </div>
+              </button>
+              <button
+                onClick={handleExportSupplierQueue}
+                className="w-full text-left px-4 py-3 hover:bg-gray-50 flex items-center gap-2 text-gray-700 rounded-b-lg"
+              >
+                <FileText className="w-4 h-4 text-blue-500" />
+                <div>
+                  <div className="font-medium">Picking List</div>
+                  <div className="text-xs text-gray-500">Para fornecedores</div>
+                </div>
               </button>
             </div>
           </div>
@@ -237,7 +315,7 @@ export default function Orders() {
 
       {/* Filters */}
       <div className="bg-white rounded-lg shadow p-4 mb-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {/* Search */}
           <div className="lg:col-span-2">
             <div className="relative">
@@ -267,22 +345,6 @@ export default function Orders() {
               <option value="SHIPPED">Enviado</option>
               <option value="DELIVERED">Entregue</option>
               <option value="CANCELLED">Cancelado</option>
-            </select>
-          </div>
-
-          {/* Supplier Filter */}
-          <div>
-            <select
-              value={supplierFilter}
-              onChange={(e) => setSupplierFilter(e.target.value)}
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-            >
-              <option value="ALL">Todos os Fornecedores</option>
-              {suppliers?.map((supplier: any) => (
-                <option key={supplier.id} value={supplier.id}>
-                  {supplier.name}
-                </option>
-              ))}
             </select>
           </div>
         </div>
@@ -332,9 +394,6 @@ export default function Orders() {
                     Cliente
                   </th>
                   <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">
-                    Fornecedor
-                  </th>
-                  <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">
                     Status
                   </th>
                   <th className="text-left py-3 px-4 text-sm font-medium text-gray-600">
@@ -356,12 +415,9 @@ export default function Orders() {
                     </td>
                     <td className="py-3 px-4 text-sm">
                       <div>{order.customerName}</div>
-                      {order.customerEmail && (
-                        <div className="text-xs text-gray-500">{order.customerEmail}</div>
+                      {order.customerPhone && (
+                        <div className="text-xs text-gray-500">{order.customerPhone}</div>
                       )}
-                    </td>
-                    <td className="py-3 px-4 text-sm">
-                      {order.supplier?.name || 'N/A'}
                     </td>
                     <td className="py-3 px-4">
                       <span className={`px-2 py-1 text-xs rounded-full ${getStatusColor(order.status)}`}>
@@ -438,19 +494,19 @@ export default function Orders() {
         }}
         onConfirm={() => {
           if (orderToCancel) {
-            updateMutation.mutate({
+            cancelMutation.mutate({
               orderId: orderToCancel.id,
-              data: { status: 'CANCELLED' }
+              reason: 'Cancelado pelo admin'
             });
           }
           setShowCancelModal(false);
           setOrderToCancel(null);
         }}
         title="Cancelar Pedido"
-        message={`Tem certeza que deseja cancelar o pedido #${orderToCancel?.orderNumber}? Esta ação não pode ser desfeita.`}
+        message={`Tem certeza que deseja cancelar o pedido #${orderToCancel?.orderNumber}? ${orderToCancel?.status !== 'PENDING' ? 'O estoque será devolvido automaticamente.' : ''}`}
         confirmText="Cancelar Pedido"
         type="danger"
-        isLoading={updateMutation.isPending}
+        isLoading={cancelMutation.isPending}
       />
 
       {/* Send to Supplier Modal */}
@@ -625,22 +681,58 @@ function OrderDetailsModal({
   onClose: () => void;
   onUpdate: () => void;
 }) {
-  const [trackingCode, setTrackingCode] = useState(order.trackingCode || '');
-  const [notes, setNotes] = useState(order.notes || '');
+  const [isEditing, setIsEditing] = useState(false);
+  const [editedItems, setEditedItems] = useState(order.items);
+  const [customerName, setCustomerName] = useState(order.customerName);
+  const [customerPhone, setCustomerPhone] = useState(order.customerPhone || '');
 
   const updateMutation = useMutation({
-    mutationFn: (data: any) => api.put(`/orders/${order.id}`, data),
+    mutationFn: (data: any) => api.put(`/admin/orders/${order.id}/edit`, data),
     onSuccess: () => {
-      toast.success('Pedido atualizado!');
+      toast.success('Pedido atualizado com sucesso!');
+      setIsEditing(false);
       onUpdate();
     },
-    onError: () => {
-      toast.error('Erro ao atualizar pedido');
+    onError: (error: any) => {
+      toast.error(error.response?.data?.error || 'Erro ao atualizar pedido');
     },
   });
 
-  const handleUpdate = () => {
-    updateMutation.mutate({ trackingCode, notes });
+  const handleSave = () => {
+    // Preparar dados para envio
+    const [firstName, ...lastNameParts] = customerName.split(' ');
+    const lastName = lastNameParts.join(' ') || firstName;
+
+    updateMutation.mutate({
+      customerFirstName: firstName,
+      customerLastName: lastName,
+      customerPhone,
+      items: editedItems.map(item => ({
+        id: item.id,
+        quantity: item.quantity,
+      })),
+    });
+  };
+
+  const handleUpdateQuantity = (itemId: string, newQuantity: number) => {
+    if (newQuantity < 1) return;
+    setEditedItems(prev =>
+      prev.map(item =>
+        item.id === itemId ? { ...item, quantity: newQuantity } : item
+      )
+    );
+  };
+
+  const handleRemoveItem = (itemId: string) => {
+    if (editedItems.length === 1) {
+      toast.error('O pedido deve ter pelo menos 1 item');
+      return;
+    }
+    setEditedItems(prev => prev.filter(item => item.id !== itemId));
+  };
+
+  const calculateTotal = () => {
+    return editedItems.reduce((sum, item) => sum + (Number(item.unitPrice) * item.quantity), 0);
   };
 
   return (
@@ -662,12 +754,44 @@ function OrderDetailsModal({
                 {order.status}
               </span>
             </div>
-            <button
-              onClick={onClose}
-              className="text-gray-500 hover:text-gray-700 text-2xl"
-            >
-              ×
-            </button>
+            <div className="flex items-center gap-2">
+              {order.status === 'PENDING' && !isEditing && (
+                <button
+                  onClick={() => setIsEditing(true)}
+                  className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm font-medium"
+                >
+                  ✏️ Editar Pedido
+                </button>
+              )}
+              {isEditing && (
+                <>
+                  <button
+                    onClick={handleSave}
+                    disabled={updateMutation.isPending}
+                    className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors text-sm font-medium disabled:opacity-50"
+                  >
+                    {updateMutation.isPending ? 'Salvando...' : '✓ Salvar'}
+                  </button>
+                  <button
+                    onClick={() => {
+                      setIsEditing(false);
+                      setEditedItems(order.items);
+                      setCustomerName(order.customerName);
+                      setCustomerPhone(order.customerPhone || '');
+                    }}
+                    className="px-4 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600 transition-colors text-sm font-medium"
+                  >
+                    Cancelar
+                  </button>
+                </>
+              )}
+              <button
+                onClick={onClose}
+                className="text-gray-500 hover:text-gray-700 text-2xl"
+              >
+                ×
+              </button>
+            </div>
           </div>
         </div>
 
@@ -677,28 +801,39 @@ function OrderDetailsModal({
             <h3 className="font-semibold text-gray-800 mb-3">Informações do Cliente</h3>
             <div className="grid grid-cols-2 gap-4 bg-gray-50 p-4 rounded-lg">
               <div>
-                <p className="text-sm text-gray-600">Nome</p>
-                <p className="font-medium">{order.customerName}</p>
+                <p className="text-sm text-gray-600 mb-1">Nome</p>
+                {isEditing ? (
+                  <input
+                    type="text"
+                    value={customerName}
+                    onChange={(e) => setCustomerName(e.target.value)}
+                    className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  />
+                ) : (
+                  <p className="font-medium">{order.customerName}</p>
+                )}
               </div>
               <div>
-                <p className="text-sm text-gray-600">Email</p>
-                <p className="font-medium">{order.customerEmail || 'N/A'}</p>
-              </div>
-              <div>
-                <p className="text-sm text-gray-600">Telefone</p>
-                <p className="font-medium">{order.customerPhone || 'N/A'}</p>
+                <p className="text-sm text-gray-600 mb-1">Telefone</p>
+                {isEditing ? (
+                  <input
+                    type="text"
+                    value={customerPhone}
+                    onChange={(e) => setCustomerPhone(e.target.value)}
+                    className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  />
+                ) : (
+                  <p className="font-medium">{order.customerPhone || 'N/A'}</p>
+                )}
               </div>
             </div>
           </div>
 
-          {/* Shipping Address */}
+          {/* Pickup info - sempre retirada no local */}
           <div>
-            <h3 className="font-semibold text-gray-800 mb-3">Endereço de Entrega</h3>
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <p>{order.shippingStreet}</p>
-              <p>{order.shippingCity} - {order.shippingState}</p>
-              <p>CEP: {order.shippingZip}</p>
-              <p>{order.shippingCountry}</p>
+            <h3 className="font-semibold text-gray-800 mb-3">Forma de Entrega</h3>
+            <div className="bg-blue-50 p-4 rounded-lg border border-blue-200">
+              <p className="text-blue-800 font-medium">🏪 Retirada no Local</p>
             </div>
           </div>
 
@@ -716,88 +851,77 @@ function OrderDetailsModal({
                   </tr>
                 </thead>
                 <tbody>
-                  {order.items.map((item) => (
+                  {(isEditing ? editedItems : order.items).map((item) => (
                     <tr key={item.id} className="border-t">
-                      <td className="py-2 px-4">{item.product.name}</td>
-                      <td className="py-2 px-4">{item.quantity}</td>
-                      <td className="py-2 px-4">R$ {Number(item.price).toFixed(2)}</td>
                       <td className="py-2 px-4">
-                        R$ {(Number(item.price) * item.quantity).toFixed(2)}
+                        {item.name || item.product?.name || 'Produto'}
+                        {item.colorOrPrint && <span className="text-gray-500 text-sm ml-2">({item.colorOrPrint})</span>}
+                        {item.size && <span className="text-gray-500 text-sm ml-1">- Tam: {item.size}</span>}
+                      </td>
+                      <td className="py-2 px-4">
+                        {isEditing ? (
+                          <div className="flex items-center gap-2">
+                            <button
+                              onClick={() => handleUpdateQuantity(item.id, item.quantity - 1)}
+                              className="px-2 py-1 border border-gray-300 rounded hover:bg-gray-100"
+                            >
+                              -
+                            </button>
+                            <span className="w-12 text-center">{item.quantity}</span>
+                            <button
+                              onClick={() => handleUpdateQuantity(item.id, item.quantity + 1)}
+                              className="px-2 py-1 border border-gray-300 rounded hover:bg-gray-100"
+                            >
+                              +
+                            </button>
+                          </div>
+                        ) : (
+                          item.quantity
+                        )}
+                      </td>
+                      <td className="py-2 px-4">R$ {Number(item.unitPrice).toFixed(2)}</td>
+                      <td className="py-2 px-4">
+                        <div className="flex items-center justify-between">
+                          <span>R$ {(Number(item.unitPrice) * item.quantity).toFixed(2)}</span>
+                          {isEditing && (
+                            <button
+                              onClick={() => handleRemoveItem(item.id)}
+                              className="ml-2 text-red-600 hover:text-red-700"
+                              title="Remover item"
+                            >
+                              <Trash2 className="w-4 h-4" />
+                            </button>
+                          )}
+                        </div>
                       </td>
                     </tr>
                   ))}
                 </tbody>
                 <tfoot className="bg-gray-50 font-semibold">
-                  <tr className="border-t">
-                    <td colSpan={3} className="py-2 px-4 text-right">Subtotal:</td>
-                    <td className="py-2 px-4">R$ {Number(order.subtotal).toFixed(2)}</td>
-                  </tr>
-                  <tr>
-                    <td colSpan={3} className="py-2 px-4 text-right">Frete:</td>
-                    <td className="py-2 px-4">R$ {Number(order.shipping).toFixed(2)}</td>
-                  </tr>
-                  <tr className="text-lg">
+                  <tr className="border-t text-lg">
                     <td colSpan={3} className="py-2 px-4 text-right">Total:</td>
-                    <td className="py-2 px-4">R$ {Number(order.total).toFixed(2)}</td>
+                    <td className="py-2 px-4">
+                      R$ {isEditing ? calculateTotal().toFixed(2) : Number(order.total).toFixed(2)}
+                      {isEditing && calculateTotal() !== Number(order.total) && (
+                        <span className="ml-2 text-sm text-orange-600">
+                          (antes: R$ {Number(order.total).toFixed(2)})
+                        </span>
+                      )}
+                    </td>
                   </tr>
                 </tfoot>
               </table>
             </div>
           </div>
 
-          {/* Tracking and Notes */}
-          <div className="grid grid-cols-2 gap-4">
-            <div>
-              <label className="block text-sm font-medium text-gray-700 mb-2">
-                Código de Rastreamento
-              </label>
-              <input
-                type="text"
-                value={trackingCode}
-                onChange={(e) => setTrackingCode(e.target.value)}
-                className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-                placeholder="BR123456789"
-              />
-            </div>
-            <div>
-              <label className="block text-sm font-medium text-gray-700 mb-2">
-                Fornecedor
-              </label>
-              <input
-                type="text"
-                value={order.supplier?.name}
-                disabled
-                className="w-full px-4 py-2 border border-gray-300 rounded-lg bg-gray-50"
-              />
-            </div>
-          </div>
-
-          <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Observações
-            </label>
-            <textarea
-              value={notes}
-              onChange={(e) => setNotes(e.target.value)}
-              rows={3}
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500"
-              placeholder="Observações sobre o pedido..."
-            />
-          </div>
         </div>
 
-        <div className="p-6 border-t flex justify-end gap-3">
+        <div className="p-6 border-t flex justify-end">
           <button
             onClick={onClose}
             className="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50"
           >
             Fechar
-          </button>
-          <button
-            onClick={handleUpdate}
-            className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700"
-          >
-            Salvar Alterações
           </button>
         </div>
       </div>
