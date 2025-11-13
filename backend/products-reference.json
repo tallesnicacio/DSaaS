@@ -1,0 +1,1858 @@
+[
+  {
+    "id": "4770354b-de79-4f9b-84dc-e6cb285a2d4e",
+    "sku": "IND-BERM-ARE-780",
+    "name": "Bermuda brim com torçal",
+    "marca": "Individuo",
+    "cor": "areia claro",
+    "fullDescription": "Individuo - areia claro"
+  },
+  {
+    "id": "5601fc09-a39c-4b32-8204-f84cca09a8ff",
+    "sku": "IND-BERM-VER-273",
+    "name": "Bermuda brim com torçal",
+    "marca": "Individuo",
+    "cor": "verde arruda",
+    "fullDescription": "Individuo - verde arruda"
+  },
+  {
+    "id": "99214c7d-9495-4a61-af16-b559904509ae",
+    "sku": "BRA-BLUS-FLA-223",
+    "name": "Blusa básica licenciada",
+    "marca": "Brandili",
+    "cor": "Flamengo",
+    "fullDescription": "Brandili - Flamengo"
+  },
+  {
+    "id": "1c149c7d-8537-4e20-ba6f-ce8fb8efe457",
+    "sku": "GOR-BLUS-AZU-286",
+    "name": "Blusa básica lisa",
+    "marca": "Gorila",
+    "cor": "azul angelina",
+    "fullDescription": "Gorila - azul angelina"
+  },
+  {
+    "id": "78707dd4-6a22-4a96-a3a9-91d9b1449cf5",
+    "sku": "GOR-BLUS-PRE-020",
+    "name": "Blusa básica lisa",
+    "marca": "Gorila",
+    "cor": "preto",
+    "fullDescription": "Gorila - preto"
+  },
+  {
+    "id": "5ac91145-3318-48e2-a904-6fc0cce24608",
+    "sku": "IND-BLUS-MAR-481",
+    "name": "Blusa básica lisa",
+    "marca": "Individuo",
+    "cor": "marfim",
+    "fullDescription": "Individuo - marfim"
+  },
+  {
+    "id": "d6bdef66-2fbd-4005-85cb-55b4ff4372ee",
+    "sku": "GLE-BLUS-ROS-821",
+    "name": "Blusa básica lisa fem",
+    "marca": "Glebri",
+    "cor": "rosa pink",
+    "fullDescription": "Glebri - rosa pink"
+  },
+  {
+    "id": "6b96475f-520f-41da-af55-c2690e24b601",
+    "sku": "GLE-BLUS-ROS-037",
+    "name": "Blusa básica lisa fem",
+    "marca": "Glebri",
+    "cor": "rosa seco",
+    "fullDescription": "Glebri - rosa seco"
+  },
+  {
+    "id": "c1bb3b79-1192-4754-9432-700a5fcca33d",
+    "sku": "BRA-BLUS-ROS-137",
+    "name": "Blusa cotton brilho",
+    "marca": "Brandili",
+    "cor": "rosa",
+    "fullDescription": "Brandili - rosa"
+  },
+  {
+    "id": "2d943521-bcbd-4adf-9360-3feaf70db790",
+    "sku": "BRA-BLUS-PRE-012",
+    "name": "Blusa cropped",
+    "marca": "Brandili",
+    "cor": "preto",
+    "fullDescription": "Brandili - preto"
+  },
+  {
+    "id": "f6abd535-ba53-4884-9fbe-98b202b4944d",
+    "sku": "BRA-BLUS-ROS-985",
+    "name": "Blusa cropped",
+    "marca": "Brandili",
+    "cor": "rosa neon",
+    "fullDescription": "Brandili - rosa neon"
+  },
+  {
+    "id": "3fa50e54-afdc-4ddb-bdb6-71949622cbfc",
+    "sku": "MIN-BLUS-NIN-669",
+    "name": "Blusa divertida",
+    "marca": "Minideia",
+    "cor": "Ninja",
+    "fullDescription": "Minideia - Ninja"
+  },
+  {
+    "id": "9c18b464-aaff-420f-bf85-e63d8c919e84",
+    "sku": "MIN-BLUS-TAR-130",
+    "name": "Blusa divertida",
+    "marca": "Minideia",
+    "cor": "Tartaruga ninja",
+    "fullDescription": "Minideia - Tartaruga ninja"
+  },
+  {
+    "id": "2f20c762-041d-4f33-a3a7-0037a36dd950",
+    "sku": "MIN-BLUS-SON-990",
+    "name": "Blusa divertida",
+    "marca": "Minideia",
+    "cor": "sonic",
+    "fullDescription": "Minideia - sonic"
+  },
+  {
+    "id": "02e53416-cc5a-4f5a-9b8b-ef05ac012f87",
+    "sku": "MIN-BLUS-MON-210",
+    "name": "Blusa divertida zíper",
+    "marca": "Minideia",
+    "cor": "Monstros",
+    "fullDescription": "Minideia - Monstros"
+  },
+  {
+    "id": "e479507b-0750-4e00-b3a5-74544b185047",
+    "sku": "BOY-BLUS-ILH-089",
+    "name": "Blusa estampada",
+    "marca": "Boy Forever",
+    "cor": "ilha",
+    "fullDescription": "Boy Forever - ilha"
+  },
+  {
+    "id": "0f887541-fd94-4b8c-b8d8-151beb89c5ec",
+    "sku": "GLE-BLUS-CON-883",
+    "name": "Blusa estampada",
+    "marca": "Glebri",
+    "cor": "construção",
+    "fullDescription": "Glebri - construção"
+  },
+  {
+    "id": "4da0ef5e-6c3d-4433-902e-7aba57a7ae72",
+    "sku": "GLE-BLUS-SOR-964",
+    "name": "Blusa estampada fem",
+    "marca": "Glebri",
+    "cor": "sorvete rosa escuro",
+    "fullDescription": "Glebri - sorvete rosa escuro"
+  },
+  {
+    "id": "00dd7155-67ef-4e96-a7bf-4966acba053a",
+    "sku": "GLE-BLUS-XAD-164",
+    "name": "Blusa estampada fem",
+    "marca": "Glebri",
+    "cor": "xadrez",
+    "fullDescription": "Glebri - xadrez"
+  },
+  {
+    "id": "1f73eef6-76ee-4455-808c-848fc288da1a",
+    "sku": "UMD-BLUS-AZU-939",
+    "name": "Blusa gola padre casual",
+    "marca": "Umdois",
+    "cor": "azul marinho listras",
+    "fullDescription": "Umdois - azul marinho listras"
+  },
+  {
+    "id": "5a5d5ae9-8d98-4102-a46a-34a84971ccec",
+    "sku": "UMD-BLUS-VER-521",
+    "name": "Blusa gola polo",
+    "marca": "Umdois",
+    "cor": "vermelha",
+    "fullDescription": "Umdois - vermelha"
+  },
+  {
+    "id": "02a918af-ae20-4985-ae57-4008abfe9e73",
+    "sku": "UMD-BLUS-OFF-939",
+    "name": "Blusa gola polo texturizada",
+    "marca": "Umdois",
+    "cor": "off white",
+    "fullDescription": "Umdois - off white"
+  },
+  {
+    "id": "4d450b75-06f2-4bfa-9adf-ec96700be4e8",
+    "sku": "UMD-BLUS-PRE-142",
+    "name": "Blusa listra fina cotton",
+    "marca": "Umdois",
+    "cor": "preto",
+    "fullDescription": "Umdois - preto"
+  },
+  {
+    "id": "a7ac079f-fa61-47e3-bedd-d2c98565d99f",
+    "sku": "IND-BLUS-VER-897",
+    "name": "Blusa listrada cotton",
+    "marca": "Individuo",
+    "cor": "Verde off",
+    "fullDescription": "Individuo - Verde off"
+  },
+  {
+    "id": "a9f8b49a-5e8f-4926-b16b-093ff85b2f92",
+    "sku": "IND-BLUS-VER-860",
+    "name": "Blusa listrada cotton",
+    "marca": "Individuo",
+    "cor": "verde petróleo",
+    "fullDescription": "Individuo - verde petróleo"
+  },
+  {
+    "id": "2f3e1adf-1d19-40cd-be65-91160468c2a9",
+    "sku": "UMD-BLUS-VER-069",
+    "name": "Blusa listrada terrestre",
+    "marca": "Umdois",
+    "cor": "verde outono",
+    "fullDescription": "Umdois - verde outono"
+  },
+  {
+    "id": "24dfe726-b5b3-449a-89f3-9a85660b452a",
+    "sku": "BRA-BLUS-FLA-442",
+    "name": "Blusa manga longa",
+    "marca": "Brandili",
+    "cor": "Flamengo",
+    "fullDescription": "Brandili - Flamengo"
+  },
+  {
+    "id": "c44f877d-8744-4ba1-b9bf-77ade57ad710",
+    "sku": "BRA-BLUS-AZU-749",
+    "name": "Blusa polo manga longa",
+    "marca": "Brandili",
+    "cor": "azul marinho",
+    "fullDescription": "Brandili - azul marinho"
+  },
+  {
+    "id": "321ad429-b894-4254-89db-79921300f710",
+    "sku": "GAR-BLUS-VER-621",
+    "name": "Blusa proteção UV",
+    "marca": "GarmuKids",
+    "cor": "verde limão",
+    "fullDescription": "GarmuKids - verde limão"
+  },
+  {
+    "id": "d88e436b-a38a-4f98-8ac9-1c695ec86ed3",
+    "sku": "BRA-BLUS-BOR-807",
+    "name": "Blusão estampado",
+    "marca": "Brandili",
+    "cor": "borboleta rosa",
+    "fullDescription": "Brandili - borboleta rosa"
+  },
+  {
+    "id": "ff9b4b28-abd1-41ee-b0c5-77f6da9b95b8",
+    "sku": "BRA-BLUS-FLO-822",
+    "name": "Blusão estampado",
+    "marca": "Brandili",
+    "cor": "flor marrom",
+    "fullDescription": "Brandili - flor marrom"
+  },
+  {
+    "id": "76b6f0f6-eef1-4858-a1b6-26f97751a803",
+    "sku": "BRA-BLUS-PRE-889",
+    "name": "Blusão moletom feminino",
+    "marca": "Brandili",
+    "cor": "preto",
+    "fullDescription": "Brandili - preto"
+  },
+  {
+    "id": "eb8c0313-6124-4570-a68b-e406f5638921",
+    "sku": "BRA-BLUS-ROS-448",
+    "name": "Blusão moletom feminino",
+    "marca": "Brandili",
+    "cor": "rosa",
+    "fullDescription": "Brandili - rosa"
+  },
+  {
+    "id": "6cd120d7-8425-4494-9cb4-aeb710f8ed0b",
+    "sku": "UMD-CAL-BEG-761",
+    "name": "Calça moletom",
+    "marca": "Umdois",
+    "cor": "bege",
+    "fullDescription": "Umdois - bege"
+  },
+  {
+    "id": "7668d3f0-1389-4d3a-85f8-8d77c5bc9bf5",
+    "sku": "UMD-CAL-PRE-948",
+    "name": "Calça moletom",
+    "marca": "Umdois",
+    "cor": "preto",
+    "fullDescription": "Umdois - preto"
+  },
+  {
+    "id": "dce2dff0-1cbd-4130-9843-be6661b1e880",
+    "sku": "UMD-CAL-TER-564",
+    "name": "Calça moletom",
+    "marca": "Umdois",
+    "cor": "terra cota",
+    "fullDescription": "Umdois - terra cota"
+  },
+  {
+    "id": "18eaa86f-9e9a-4175-b462-60b4c3f97274",
+    "sku": "YOO-CAL-AMA-895",
+    "name": "Calça moletom",
+    "marca": "Yooop",
+    "cor": "amarelo",
+    "fullDescription": "Yooop - amarelo"
+  },
+  {
+    "id": "70a232b4-dc5d-44cd-b088-6c2ef21d02c2",
+    "sku": "YOO-CAL-AZU-077",
+    "name": "Calça moletom",
+    "marca": "Yooop",
+    "cor": "azul marinho",
+    "fullDescription": "Yooop - azul marinho"
+  },
+  {
+    "id": "775e59bc-cc3e-4c54-b6a9-fcc677170173",
+    "sku": "YOO-CAL-VER-381",
+    "name": "Calça moletom",
+    "marca": "Yooop",
+    "cor": "verde",
+    "fullDescription": "Yooop - verde"
+  },
+  {
+    "id": "b22b4f04-f7ec-4c8c-b48c-d7fc0ac458de",
+    "sku": "BRA-CAL-LIL-286",
+    "name": "Calça moletom jogger feminina",
+    "marca": "Brandili",
+    "cor": "lilás",
+    "fullDescription": "Brandili - lilás"
+  },
+  {
+    "id": "359d4e57-d324-4ead-a0dc-1fd84e6e113d",
+    "sku": "BRA-CAL-PRE-475",
+    "name": "Calça moletom jogger feminina",
+    "marca": "Brandili",
+    "cor": "preto",
+    "fullDescription": "Brandili - preto"
+  },
+  {
+    "id": "4f8926fb-0e98-4d96-8b24-c35f5db51fef",
+    "sku": "BRA-CAL-ROS-284",
+    "name": "Calça moletom jogger feminina",
+    "marca": "Brandili",
+    "cor": "rosa",
+    "fullDescription": "Brandili - rosa"
+  },
+  {
+    "id": "f219fb6c-abf5-4cdd-84ea-37553ff945d8",
+    "sku": "BRA-CAL-AZU-559",
+    "name": "Calça moletom jogger masculino",
+    "marca": "Brandili",
+    "cor": "azul claro",
+    "fullDescription": "Brandili - azul claro"
+  },
+  {
+    "id": "2cc22c75-61da-4bc8-b721-3a82f17e936f",
+    "sku": "BRA-CAL-AZU-360",
+    "name": "Calça moletom jogger masculino",
+    "marca": "Brandili",
+    "cor": "azul marinho",
+    "fullDescription": "Brandili - azul marinho"
+  },
+  {
+    "id": "dd363c5d-1b85-41a8-9d07-a713871afd45",
+    "sku": "BRA-CAL-PRE-894",
+    "name": "Calça moletom jogger masculino",
+    "marca": "Brandili",
+    "cor": "preto",
+    "fullDescription": "Brandili - preto"
+  },
+  {
+    "id": "dec0eac1-eafc-4f5c-b857-213a1fce1310",
+    "sku": "FR-CAMI-AMA-491",
+    "name": "Camisa básica",
+    "marca": "FR Kids",
+    "cor": "amarela",
+    "fullDescription": "FR Kids - amarela"
+  },
+  {
+    "id": "04ff65b5-d459-44c0-80d7-773b306f81a2",
+    "sku": "FR-CAMI-GOI-649",
+    "name": "Camisa básica",
+    "marca": "FR Kids",
+    "cor": "goiaba",
+    "fullDescription": "FR Kids - goiaba"
+  },
+  {
+    "id": "24d598cd-af85-412b-b250-234b27288b87",
+    "sku": "FR-CAMI-PRE-863",
+    "name": "Camisa básica",
+    "marca": "FR Kids",
+    "cor": "preta",
+    "fullDescription": "FR Kids - preta"
+  },
+  {
+    "id": "20ae492f-8339-4d3e-990b-4ac206a9acc8",
+    "sku": "FR-CAMI-VER-105",
+    "name": "Camisa básica",
+    "marca": "FR Kids",
+    "cor": "verde musgo",
+    "fullDescription": "FR Kids - verde musgo"
+  },
+  {
+    "id": "e7665fba-f165-413d-abf2-5a3f6c962206",
+    "sku": "IND-CAMI-AZU-528",
+    "name": "Camisa básica",
+    "marca": "Individuo",
+    "cor": "azul elétrico",
+    "fullDescription": "Individuo - azul elétrico"
+  },
+  {
+    "id": "0950d4e7-fb0b-4ea3-ae69-8570aec540f0",
+    "sku": "IND-CAMI-BRA-059",
+    "name": "Camisa básica",
+    "marca": "Individuo",
+    "cor": "branca",
+    "fullDescription": "Individuo - branca"
+  },
+  {
+    "id": "9e201fe4-4325-43fa-9346-6f7300285250",
+    "sku": "IND-CAMI-LAR-507",
+    "name": "Camisa básica",
+    "marca": "Individuo",
+    "cor": "laranja",
+    "fullDescription": "Individuo - laranja"
+  },
+  {
+    "id": "c9db7bf3-9616-48eb-bb43-8559e06830b9",
+    "sku": "IND-CAMI-ROS-192",
+    "name": "Camisa básica",
+    "marca": "Individuo",
+    "cor": "rosa",
+    "fullDescription": "Individuo - rosa"
+  },
+  {
+    "id": "a4335605-66da-4ca5-9ff6-308462309d25",
+    "sku": "IND-CAMI-VER-505",
+    "name": "Camisa básica",
+    "marca": "Individuo",
+    "cor": "verde",
+    "fullDescription": "Individuo - verde"
+  },
+  {
+    "id": "1b75ae1b-1550-4bb5-ab4d-8cb4f0eb59a0",
+    "sku": "UMD-CAMI-AZU-458",
+    "name": "Camisa manga longa breeze",
+    "marca": "Umdois",
+    "cor": "azul marinho",
+    "fullDescription": "Umdois - azul marinho"
+  },
+  {
+    "id": "8110757a-8f7b-4d2d-8119-1dec11000d79",
+    "sku": "UMD-CASA-AZU-585",
+    "name": "Casaco moletom",
+    "marca": "Umdois",
+    "cor": "azul marinho",
+    "fullDescription": "Umdois - azul marinho"
+  },
+  {
+    "id": "023c7879-1925-4fc4-95d1-48fa77a4f804",
+    "sku": "UMD-CASA-BEG-828",
+    "name": "Casaco moletom",
+    "marca": "Umdois",
+    "cor": "bege",
+    "fullDescription": "Umdois - bege"
+  },
+  {
+    "id": "05070b84-e5a7-40b2-a6d8-62673546f82c",
+    "sku": "UMD-CASA-PRE-118",
+    "name": "Casaco moletom",
+    "marca": "Umdois",
+    "cor": "preto",
+    "fullDescription": "Umdois - preto"
+  },
+  {
+    "id": "b8127796-0e86-4773-8720-154a3b5c3efa",
+    "sku": "UMD-CASA-TER-327",
+    "name": "Casaco moletom",
+    "marca": "Umdois",
+    "cor": "terra cota",
+    "fullDescription": "Umdois - terra cota"
+  },
+  {
+    "id": "119da3fe-fdf1-4150-a48b-353c0fe0cb32",
+    "sku": "BRA-CASA-AZU-422",
+    "name": "Casaco moletom 3D",
+    "marca": "Brandili",
+    "cor": "azul marinho dino",
+    "fullDescription": "Brandili - azul marinho dino"
+  },
+  {
+    "id": "f25200b2-fdfb-45cc-8641-aa51c134b793",
+    "sku": "YOO-CASA-COR-209",
+    "name": "Casaco moletom bolso",
+    "marca": "Yooop",
+    "cor": "coral e amarelo",
+    "fullDescription": "Yooop - coral e amarelo"
+  },
+  {
+    "id": "e059da5a-437a-4efc-bf95-6fd977fa1aa9",
+    "sku": "YOO-CASA-PRE-870",
+    "name": "Casaco moletom bolso",
+    "marca": "Yooop",
+    "cor": "preto",
+    "fullDescription": "Yooop - preto"
+  },
+  {
+    "id": "a05791a3-ba3a-4aa0-a4ba-40a12f684ddd",
+    "sku": "YOO-CASA-ON-118",
+    "name": "Casaco moletom estampado fem",
+    "marca": "Yooop",
+    "cor": "onça pink",
+    "fullDescription": "Yooop - onça pink"
+  },
+  {
+    "id": "36d4348d-1af5-42db-93c5-a414b240c79f",
+    "sku": "YOO-CASA-PO-833",
+    "name": "Casaco moletom estampado fem",
+    "marca": "Yooop",
+    "cor": "poá",
+    "fullDescription": "Yooop - poá"
+  },
+  {
+    "id": "bc59737a-f15e-4f34-96d6-ff0588412b29",
+    "sku": "YOO-CASA-AZU-250",
+    "name": "Casaco moletom smile",
+    "marca": "Yooop",
+    "cor": "azul marinho",
+    "fullDescription": "Yooop - azul marinho"
+  },
+  {
+    "id": "97e5eace-e504-4a77-8fe0-69c0cefa75b1",
+    "sku": "YOO-CASA-MAR-696",
+    "name": "Casaco tricot",
+    "marca": "Yooop",
+    "cor": "marrom",
+    "fullDescription": "Yooop - marrom"
+  },
+  {
+    "id": "73c80cdc-6e75-4537-94e4-c3ff293b329e",
+    "sku": "ONK-COJU-AZU-153",
+    "name": "Cojunto térmico",
+    "marca": "OnKids",
+    "cor": "azul marinho",
+    "fullDescription": "OnKids - azul marinho"
+  },
+  {
+    "id": "f1f93be1-938a-4d28-9061-100086f95c9d",
+    "sku": "ONK-COJU-ROS-152",
+    "name": "Cojunto térmico",
+    "marca": "OnKids",
+    "cor": "rosa",
+    "fullDescription": "OnKids - rosa"
+  },
+  {
+    "id": "4c724f2c-7229-4832-bcba-d04a299e7340",
+    "sku": "BRA-CONJ-FLO-252",
+    "name": "Conj. blusão/legging estampado",
+    "marca": "Brandili",
+    "cor": "flor marrom",
+    "fullDescription": "Brandili - flor marrom"
+  },
+  {
+    "id": "29eb3a4c-f00e-4500-8a4d-f55d324cbb4e",
+    "sku": "FUM-CONJ-VER-697",
+    "name": "Conj. bolso listras",
+    "marca": "Fump",
+    "cor": "verde",
+    "fullDescription": "Fump - verde"
+  },
+  {
+    "id": "598221af-fb81-4ae2-8532-69d15082c66f",
+    "sku": "FUM-CONJ-DIN-570",
+    "name": "Conj. moletom",
+    "marca": "Fump",
+    "cor": "dinossauro",
+    "fullDescription": "Fump - dinossauro"
+  },
+  {
+    "id": "94029794-1d90-4ff6-b6e8-2a52efaa0410",
+    "sku": "BRA-CONJ-CAL-922",
+    "name": "Conj. moletom cropped estrelas",
+    "marca": "Brandili",
+    "cor": "calça e blusa cinza",
+    "fullDescription": "Brandili - calça e blusa cinza"
+  },
+  {
+    "id": "7b16c85b-29e3-4319-ab14-69c79ee5743a",
+    "sku": "BRA-CONJ-CAL-717",
+    "name": "Conj. moletom cropped estrelas",
+    "marca": "Brandili",
+    "cor": "calça rosa e blusa azul",
+    "fullDescription": "Brandili - calça rosa e blusa azul"
+  },
+  {
+    "id": "210f28d4-65a8-412f-8f08-d8f29334480d",
+    "sku": "GOR-CONJ-DIN-124",
+    "name": "Conj. moletom estampado",
+    "marca": "Gorila",
+    "cor": "dino blusa lisa",
+    "fullDescription": "Gorila - dino blusa lisa"
+  },
+  {
+    "id": "cc865e31-1639-4ce3-a193-fef49ecb0e34",
+    "sku": "GOR-CONJ-DIN-810",
+    "name": "Conj. moletom estampado",
+    "marca": "Gorila",
+    "cor": "dino divertido short liso azul",
+    "fullDescription": "Gorila - dino divertido short liso azul"
+  },
+  {
+    "id": "bddd69e4-6e08-4755-abe9-c68e202ae572",
+    "sku": "IND-CONJ-FOG-742",
+    "name": "Conj. moletom estampado",
+    "marca": "Individuo",
+    "cor": "foguete",
+    "fullDescription": "Individuo - foguete"
+  },
+  {
+    "id": "6f80c910-d8a8-47cb-8963-e4a85d5f7922",
+    "sku": "YOO-CONJ-PO-728",
+    "name": "Conj. moletom estampado fem",
+    "marca": "Yooop",
+    "cor": "poá",
+    "fullDescription": "Yooop - poá"
+  },
+  {
+    "id": "bd1715ba-2962-4543-a127-0fe9f678e8f8",
+    "sku": "YOO-CONJ-PRE-125",
+    "name": "Conj. moletom estampado fem",
+    "marca": "Yooop",
+    "cor": "preto de coração",
+    "fullDescription": "Yooop - preto de coração"
+  },
+  {
+    "id": "b109a4e3-b495-4847-9400-65ce515481a0",
+    "sku": "BRA-CONJ-CAS-139",
+    "name": "Conj. moletom leggin estrelas",
+    "marca": "Brandili",
+    "cor": "casaco azul",
+    "fullDescription": "Brandili - casaco azul"
+  },
+  {
+    "id": "5d9332df-1f1c-46d7-9dd2-ee21018d5f25",
+    "sku": "BRA-CONJ-CAS-326",
+    "name": "Conj. moletom leggin estrelas",
+    "marca": "Brandili",
+    "cor": "casaco rosa",
+    "fullDescription": "Brandili - casaco rosa"
+  },
+  {
+    "id": "4267890d-e4d3-401d-9698-33f9b41091e8",
+    "sku": "GOR-CONJ-SUM-577",
+    "name": "Conj. social listra",
+    "marca": "Gorila",
+    "cor": "summer",
+    "fullDescription": "Gorila - summer"
+  },
+  {
+    "id": "67c6b8e7-de41-4390-b347-12b0e25fbf8d",
+    "sku": "FUM-CONJ-ANI-003",
+    "name": "Conj. tactel regata",
+    "marca": "Fump",
+    "cor": "animais",
+    "fullDescription": "Fump - animais"
+  },
+  {
+    "id": "48400d73-ad9f-498b-9014-9475471b3a52",
+    "sku": "GAR-CONJ-LIL-636",
+    "name": "Conjunto 3 peças praia",
+    "marca": "GarmuKids",
+    "cor": "Lilo e Stitch",
+    "fullDescription": "GarmuKids - Lilo e Stitch"
+  },
+  {
+    "id": "8739674e-c94b-419e-af52-3c6f76f3d45a",
+    "sku": "GAR-CONJ-SER-244",
+    "name": "Conjunto 3 peças praia",
+    "marca": "GarmuKids",
+    "cor": "Sereia",
+    "fullDescription": "GarmuKids - Sereia"
+  },
+  {
+    "id": "696c12bb-b6c2-4d24-891f-26c8542e2a34",
+    "sku": "GAR-CONJ-STI-343",
+    "name": "Conjunto 3 peças praia",
+    "marca": "GarmuKids",
+    "cor": "Stitch balão rosa",
+    "fullDescription": "GarmuKids - Stitch balão rosa"
+  },
+  {
+    "id": "16049186-1dc6-4ce4-88aa-da240e6c639b",
+    "sku": "ONK-CONJ-ARC-583",
+    "name": "Conjunto blusa calça estampado",
+    "marca": "OnKids",
+    "cor": "arco íris",
+    "fullDescription": "OnKids - arco íris"
+  },
+  {
+    "id": "f9d8458c-3e56-4c6c-8440-84129c5ddfde",
+    "sku": "MIN-CONJ-ARC-691",
+    "name": "Conjunto cropped short",
+    "marca": "MinhaMenina",
+    "cor": "arco íris coração",
+    "fullDescription": "MinhaMenina - arco íris coração"
+  },
+  {
+    "id": "af7ef628-2304-4ff4-9b4a-2675017438ac",
+    "sku": "ONK-CONJ-FRU-564",
+    "name": "Conjunto curto estampado",
+    "marca": "OnKids",
+    "cor": "frutaria",
+    "fullDescription": "OnKids - frutaria"
+  },
+  {
+    "id": "b7ca8ac0-5d62-44aa-a697-efb630514684",
+    "sku": "ONK-CONJ-LOV-435",
+    "name": "Conjunto curto estampado",
+    "marca": "OnKids",
+    "cor": "love",
+    "fullDescription": "OnKids - love"
+  },
+  {
+    "id": "158ae7d8-2474-49d8-b50d-5926df9a2813",
+    "sku": "ONK-CONJ-FLO-521",
+    "name": "Conjunto longo estampado",
+    "marca": "OnKids",
+    "cor": "Flowers",
+    "fullDescription": "OnKids - Flowers"
+  },
+  {
+    "id": "ec659f27-3dc5-4080-a3af-274344e703b8",
+    "sku": "ONK-CONJ-PLA-567",
+    "name": "Conjunto longo estampado",
+    "marca": "OnKids",
+    "cor": "Planeta flor",
+    "fullDescription": "OnKids - Planeta flor"
+  },
+  {
+    "id": "9d9fab47-9dfd-423d-bc93-8fe5c526ac69",
+    "sku": "ONK-CONJ-TUM-195",
+    "name": "Conjunto longo estampado",
+    "marca": "OnKids",
+    "cor": "tum tum",
+    "fullDescription": "OnKids - tum tum"
+  },
+  {
+    "id": "ed0409ff-26aa-4017-aad1-4db278f49d82",
+    "sku": "ONK-CONJ-ROS-226",
+    "name": "Conjunto longo liso",
+    "marca": "OnKids",
+    "cor": "rosa",
+    "fullDescription": "OnKids - rosa"
+  },
+  {
+    "id": "9cf89402-5a45-4f23-87a2-cad15717535e",
+    "sku": "BRA-CONJ-FLA-034",
+    "name": "Conjunto moletom",
+    "marca": "Brandili",
+    "cor": "Flamengo",
+    "fullDescription": "Brandili - Flamengo"
+  },
+  {
+    "id": "f7462ef0-2b74-432b-8c27-8c6bac1fd41b",
+    "sku": "BRA-CONJ-ROS-227",
+    "name": "Conjunto moletom Minie",
+    "marca": "Brandili",
+    "cor": "rosa",
+    "fullDescription": "Brandili - rosa"
+  },
+  {
+    "id": "6cf6efab-18f8-43f6-a494-b1a5c7817515",
+    "sku": "BRA-CONJ-CAS-714",
+    "name": "Conjunto moletom dino",
+    "marca": "Brandili",
+    "cor": "casaco cinza",
+    "fullDescription": "Brandili - casaco cinza"
+  },
+  {
+    "id": "2063a26c-3f46-4bf2-bab0-1edca476bdcf",
+    "sku": "BRA-CONJ-CAS-882",
+    "name": "Conjunto moletom dino",
+    "marca": "Brandili",
+    "cor": "casaco preto",
+    "fullDescription": "Brandili - casaco preto"
+  },
+  {
+    "id": "1757c42c-0e3a-4e90-8957-b03353af98f3",
+    "sku": "FAC-CONJ-HEL-661",
+    "name": "Conjunto moletom short",
+    "marca": "Faceirinha",
+    "cor": "Hello kity",
+    "fullDescription": "Faceirinha - Hello kity"
+  },
+  {
+    "id": "4a597dd2-2a6a-48ab-aff2-f1417b8328e7",
+    "sku": "GAR-CONJ-MUL-895",
+    "name": "Conjunto praia feminino",
+    "marca": "GarmuKids",
+    "cor": "Mulher maravilha",
+    "fullDescription": "GarmuKids - Mulher maravilha"
+  },
+  {
+    "id": "a26018dc-44cb-40a1-979c-3222f911603a",
+    "sku": "GAR-CONJ-STI-651",
+    "name": "Conjunto praia feminino",
+    "marca": "GarmuKids",
+    "cor": "Stitch",
+    "fullDescription": "GarmuKids - Stitch"
+  },
+  {
+    "id": "0253f1ea-ffa7-4191-beea-75cc6e6918fe",
+    "sku": "GAR-CONJ-POW-633",
+    "name": "Conjunto praia masculino",
+    "marca": "GarmuKids",
+    "cor": "power carros",
+    "fullDescription": "GarmuKids - power carros"
+  },
+  {
+    "id": "378eac89-cfe9-4acc-ad64-74f06e1952e7",
+    "sku": "GAR-CONJ-SHA-435",
+    "name": "Conjunto praia masculino",
+    "marca": "GarmuKids",
+    "cor": "shark listras",
+    "fullDescription": "GarmuKids - shark listras"
+  },
+  {
+    "id": "37357640-94b7-4629-8dff-efd2112c544f",
+    "sku": "PEI-CONJ-SAV-747",
+    "name": "Conjunto praia masculino",
+    "marca": "Peixote Kids",
+    "cor": "savana",
+    "fullDescription": "Peixote Kids - savana"
+  },
+  {
+    "id": "f31ef1dc-cfeb-4e1b-852c-7e5f0ff50dad",
+    "sku": "PEI-CONJ-ZOO-973",
+    "name": "Conjunto praia masculino",
+    "marca": "Peixote Kids",
+    "cor": "zoologico",
+    "fullDescription": "Peixote Kids - zoologico"
+  },
+  {
+    "id": "dae5e098-6d41-4301-80fc-422be5c360df",
+    "sku": "BRA-CONJ-AMA-882",
+    "name": "Conjunto regata cropped",
+    "marca": "Brandili",
+    "cor": "amarelo neon short rosa",
+    "fullDescription": "Brandili - amarelo neon short rosa"
+  },
+  {
+    "id": "dae773d0-e693-41c2-8c22-e5b4bfd025d9",
+    "sku": "FAC-CONJ-HEL-639",
+    "name": "Conjunto short saia Yasmin",
+    "marca": "Faceirinha",
+    "cor": "Hello Kitty pink",
+    "fullDescription": "Faceirinha - Hello Kitty pink"
+  },
+  {
+    "id": "8d7df788-2d10-4086-9147-f99e83f6984d",
+    "sku": "FAC-CONJ-LIL-202",
+    "name": "Conjunto short saia Yasmin",
+    "marca": "Faceirinha",
+    "cor": "Lilás",
+    "fullDescription": "Faceirinha - Lilás"
+  },
+  {
+    "id": "a731360e-bae6-4ab0-aefd-3b105a5d3eb5",
+    "sku": "GLE-CROP-GAT-300",
+    "name": "Cropped estampado",
+    "marca": "Glebri",
+    "cor": "gatinha",
+    "fullDescription": "Glebri - gatinha"
+  },
+  {
+    "id": "e0ac92a0-ea54-4e02-8e65-2d9d86e1a7fe",
+    "sku": "GLE-CROP-PIC-196",
+    "name": "Cropped estampado",
+    "marca": "Glebri",
+    "cor": "picolé/sorvete rosa escuro",
+    "fullDescription": "Glebri - picolé/sorvete rosa escuro"
+  },
+  {
+    "id": "78c652d1-11a0-41b0-b088-b6447c726027",
+    "sku": "GLE-CROP-SMI-327",
+    "name": "Cropped estampado",
+    "marca": "Glebri",
+    "cor": "smile",
+    "fullDescription": "Glebri - smile"
+  },
+  {
+    "id": "c1e0b40d-7b6e-4edb-be76-ba65c4a93287",
+    "sku": "GLE-CROP-SOR-236",
+    "name": "Cropped estampado",
+    "marca": "Glebri",
+    "cor": "sorvete rosa claro",
+    "fullDescription": "Glebri - sorvete rosa claro"
+  },
+  {
+    "id": "2e6c4293-dbec-4e54-8716-8ceba2f47cd4",
+    "sku": "GLE-CROP-UNI-798",
+    "name": "Cropped estampado",
+    "marca": "Glebri",
+    "cor": "unicórnio",
+    "fullDescription": "Glebri - unicórnio"
+  },
+  {
+    "id": "5ad0ac76-1cf8-4308-9fb1-47ffad033819",
+    "sku": "GLE-CROP-XAD-807",
+    "name": "Cropped estampado",
+    "marca": "Glebri",
+    "cor": "xadrez",
+    "fullDescription": "Glebri - xadrez"
+  },
+  {
+    "id": "5a364018-431a-4ba9-933a-51c42b9ed7ba",
+    "sku": "FAN-FANT-MUL-684",
+    "name": "Fantasia especial",
+    "marca": "Fantasia",
+    "cor": "Mulher maravilha",
+    "fullDescription": "Fantasia - Mulher maravilha"
+  },
+  {
+    "id": "2a31ac29-df87-45d4-a3a4-314c9d23b794",
+    "sku": "FAN-FANT-RYD-984",
+    "name": "Fantasia especial",
+    "marca": "Fantasia",
+    "cor": "Ryder",
+    "fullDescription": "Fantasia - Ryder - Patrulha canina"
+  },
+  {
+    "id": "2187bd61-5a21-4f72-bf0e-f1572f6bf578",
+    "sku": "FAN-FANT-ANN-443",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Anna Frozen",
+    "fullDescription": "Fantasia - Anna Frozen"
+  },
+  {
+    "id": "490f51c0-fec7-47f1-855f-8e52f9eba22f",
+    "sku": "FAN-FANT-AVE-180",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Aventureira vermelha",
+    "fullDescription": "Fantasia - Aventureira vermelha"
+  },
+  {
+    "id": "9b6869cf-28f8-4bd5-8899-3cf4a4fa5d00",
+    "sku": "FAN-FANT-BAT-943",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Batman",
+    "fullDescription": "Fantasia - Batman"
+  },
+  {
+    "id": "afa75f76-2ffa-445f-a0fd-011bdc49ebac",
+    "sku": "FAN-FANT-BUZ-190",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "BuzzlightYear",
+    "fullDescription": "Fantasia - BuzzlightYear"
+  },
+  {
+    "id": "92903433-76a5-45fd-ae5a-7f3bfb38ae99",
+    "sku": "FAN-FANT-CAP-061",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Capitão America",
+    "fullDescription": "Fantasia - Capitão America"
+  },
+  {
+    "id": "c23389a4-689d-473f-8f9d-9ab1b039446b",
+    "sku": "FAN-FANT-CHA-664",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Chaves",
+    "fullDescription": "Fantasia - Chaves"
+  },
+  {
+    "id": "45bfd867-2073-49a1-b221-b3236e0773c3",
+    "sku": "FAN-FANT-ELS-001",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Elsa Frozen",
+    "fullDescription": "Fantasia - Elsa Frozen"
+  },
+  {
+    "id": "ae4a6250-fc85-4b8e-8171-4ba18a3dba62",
+    "sku": "FAN-FANT-HUL-304",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Hulk",
+    "fullDescription": "Fantasia - Hulk"
+  },
+  {
+    "id": "19e8d38d-8010-4292-a4c0-fde5489a94c3",
+    "sku": "FAN-FANT-LAD-943",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Lady bug",
+    "fullDescription": "Fantasia - Lady bug"
+  },
+  {
+    "id": "012e4399-322d-48ac-a9ca-f68f024f697c",
+    "sku": "FAN-FANT-MAR-161",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Mario",
+    "fullDescription": "Fantasia - Mario"
+  },
+  {
+    "id": "8a396359-46d7-4b62-ae55-343bfd42375a",
+    "sku": "FAN-FANT-MUL-017",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Mulher maravilha",
+    "fullDescription": "Fantasia - Mulher maravilha"
+  },
+  {
+    "id": "036bc4f0-8295-4aa1-9c0f-ed6c13a2adbc",
+    "sku": "FAN-FANT-NAR-253",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Naruto",
+    "fullDescription": "Fantasia - Naruto"
+  },
+  {
+    "id": "83ae249b-f0cc-4e90-87bd-3aab3098d70e",
+    "sku": "FAN-FANT-PJ-332",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "PJ Mask menino gato",
+    "fullDescription": "Fantasia - PJ Mask menino gato"
+  },
+  {
+    "id": "9c9cf55f-604c-4635-825c-bda0922e4793",
+    "sku": "FAN-FANT-SON-389",
+    "name": "Fantasia simples",
+    "marca": "Fantasia",
+    "cor": "Sonic",
+    "fullDescription": "Fantasia - Sonic"
+  },
+  {
+    "id": "8c2b6020-24f6-4f79-967c-2588922889e2",
+    "sku": "YOO-JAQU-AMA-503",
+    "name": "Jaqueta Corta vento",
+    "marca": "Yooop",
+    "cor": "amarelo",
+    "fullDescription": "Yooop - amarelo"
+  },
+  {
+    "id": "ad8c68e9-3b08-4d02-b712-5f1feca2478e",
+    "sku": "BRA-JAQU-FLA-838",
+    "name": "Jaqueta corta vento",
+    "marca": "Brandili",
+    "cor": "Flamengo",
+    "fullDescription": "Brandili - Flamengo"
+  },
+  {
+    "id": "1bde2553-2015-4be9-8ef9-83cbda57218b",
+    "sku": "BRA-JAQU-CAP-968",
+    "name": "Jaqueta corta vento Marvel",
+    "marca": "Brandili",
+    "cor": "Capitão America",
+    "fullDescription": "Brandili - Capitão America"
+  },
+  {
+    "id": "674dd69a-61b2-4c2e-adb1-18f70b62411b",
+    "sku": "BRA-JAQU-HOM-144",
+    "name": "Jaqueta corta vento Marvel",
+    "marca": "Brandili",
+    "cor": "Homem de ferro",
+    "fullDescription": "Brandili - Homem de ferro"
+  },
+  {
+    "id": "cbd35ebb-cc93-47cf-b3e3-29eac805fb7e",
+    "sku": "BRA-JAQU-HUL-881",
+    "name": "Jaqueta corta vento Marvel",
+    "marca": "Brandili",
+    "cor": "Hulk",
+    "fullDescription": "Brandili - Hulk"
+  },
+  {
+    "id": "4b880917-42f4-4fa3-a6d8-cd5768481b3d",
+    "sku": "BRA-JAQU-MIN-535",
+    "name": "Jaqueta corta vento Minecraft",
+    "marca": "Brandili",
+    "cor": "Minecraft preto",
+    "fullDescription": "Brandili - Minecraft preto"
+  },
+  {
+    "id": "63242cb6-cdc6-4f80-9fda-5d6acfd85e2d",
+    "sku": "BRA-JAQU-AZU-316",
+    "name": "Jaqueta corta vento Spider man",
+    "marca": "Brandili",
+    "cor": "azul/vermelho",
+    "fullDescription": "Brandili - azul/vermelho"
+  },
+  {
+    "id": "a9d56cff-7b29-4c1b-b25d-69bf0c49aa40",
+    "sku": "BRA-JAQU-PRE-150",
+    "name": "Jaqueta corta vento Spider man",
+    "marca": "Brandili",
+    "cor": "preto/vermelho",
+    "fullDescription": "Brandili - preto/vermelho"
+  },
+  {
+    "id": "895db635-84c1-4b94-bb83-b4facb2a7f7d",
+    "sku": "BRA-JAQU-BEG-467",
+    "name": "Jaqueta matelada feminina",
+    "marca": "Brandili",
+    "cor": "bege",
+    "fullDescription": "Brandili - bege"
+  },
+  {
+    "id": "83454c5e-03e0-4c65-99f5-10c465097dc7",
+    "sku": "BRA-JAQU-ROS-411",
+    "name": "Jaqueta matelada feminina",
+    "marca": "Brandili",
+    "cor": "rosa",
+    "fullDescription": "Brandili - rosa"
+  },
+  {
+    "id": "e2e7b3e3-6bf2-4152-8f8b-c30871bfe6b8",
+    "sku": "BRA-JAQU-FLA-526",
+    "name": "Jaqueta moletom",
+    "marca": "Brandili",
+    "cor": "Flamengo",
+    "fullDescription": "Brandili - Flamengo"
+  },
+  {
+    "id": "9e9f11a2-039c-4ce1-bd0d-8ec11e92ebe0",
+    "sku": "BRA-JAQU-AZU-790",
+    "name": "Jaqueta moletom",
+    "marca": "Brandili",
+    "cor": "azul marinho",
+    "fullDescription": "Brandili - azul marinho"
+  },
+  {
+    "id": "208bdaeb-c15a-40e3-82cb-4af481dfd0ad",
+    "sku": "BRA-JAQU-PRE-284",
+    "name": "Jaqueta moletom",
+    "marca": "Brandili",
+    "cor": "preto",
+    "fullDescription": "Brandili - preto"
+  },
+  {
+    "id": "d2f96843-626f-40a1-aae8-259947de8056",
+    "sku": "BRA-JAQU-AZU-463",
+    "name": "Jaqueta puffer",
+    "marca": "Brandili",
+    "cor": "azul marinho",
+    "fullDescription": "Brandili - azul marinho"
+  },
+  {
+    "id": "437fd77b-948e-46bf-aa8c-2302ef8f048f",
+    "sku": "BRA-JAQU-PRE-806",
+    "name": "Jaqueta puffer",
+    "marca": "Brandili",
+    "cor": "preto",
+    "fullDescription": "Brandili - preto"
+  },
+  {
+    "id": "90560357-48ab-4731-86f6-261761516371",
+    "sku": "BRA-JAQU-ROS-714",
+    "name": "Jaqueta puffer",
+    "marca": "Brandili",
+    "cor": "rosa",
+    "fullDescription": "Brandili - rosa"
+  },
+  {
+    "id": "10b786bf-a6cc-464d-ae0a-18903e4294b4",
+    "sku": "FAC-JARD-ROS-602",
+    "name": "Jardineira love",
+    "marca": "Faceirinha",
+    "cor": "rosa pink",
+    "fullDescription": "Faceirinha - rosa pink"
+  },
+  {
+    "id": "eea31c94-4690-4e77-9137-c6bfbdc76f56",
+    "sku": "FAC-JARD-TER-219",
+    "name": "Jardineira love",
+    "marca": "Faceirinha",
+    "cor": "terra cota",
+    "fullDescription": "Faceirinha - terra cota"
+  },
+  {
+    "id": "a9d708b1-9638-4f31-b4bb-61edc2efc6be",
+    "sku": "FAC-JARD-VER-721",
+    "name": "Jardineira love",
+    "marca": "Faceirinha",
+    "cor": "verde limão",
+    "fullDescription": "Faceirinha - verde limão"
+  },
+  {
+    "id": "840bbc03-bcf5-4bb2-9166-95f473ad9855",
+    "sku": "BRA-LEGG-AZU-389",
+    "name": "Leggin brilho lisa",
+    "marca": "Brandili",
+    "cor": "azul marinho",
+    "fullDescription": "Brandili - azul marinho"
+  },
+  {
+    "id": "7d7db129-2cbe-4682-932b-0650ce310f8a",
+    "sku": "BRA-LEGG-ROS-795",
+    "name": "Leggin brilho lisa",
+    "marca": "Brandili",
+    "cor": "rosa",
+    "fullDescription": "Brandili - rosa"
+  },
+  {
+    "id": "a9050b60-14da-41ff-af72-fa6475d61489",
+    "sku": "BRA-LEGG-PRE-353",
+    "name": "Leggin estampada",
+    "marca": "Brandili",
+    "cor": "preta com flor",
+    "fullDescription": "Brandili - preta com flor"
+  },
+  {
+    "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+    "sku": "BRA-LEGG-ROS-616",
+    "name": "Leggin estampada",
+    "marca": "Brandili",
+    "cor": "rosa com coração",
+    "fullDescription": "Brandili - rosa com coração"
+  },
+  {
+    "id": "5b34e13f-6291-4205-937b-50c1a3882d91",
+    "sku": "MIN-MACA-XAD-202",
+    "name": "Macaquinho",
+    "marca": "MinhaMenina",
+    "cor": "xadrez",
+    "fullDescription": "MinhaMenina - xadrez"
+  },
+  {
+    "id": "95d88bc0-203c-48e1-be99-f930efb3ab1e",
+    "sku": "GAR-MAI-COR-046",
+    "name": "Maiô de alça",
+    "marca": "GarmuKids",
+    "cor": "corações",
+    "fullDescription": "GarmuKids - corações"
+  },
+  {
+    "id": "35a57f30-22a0-47fa-bbf1-8d2d973b7ec6",
+    "sku": "GAR-MAI-FRU-516",
+    "name": "Maiô de alça",
+    "marca": "GarmuKids",
+    "cor": "frutas",
+    "fullDescription": "GarmuKids - frutas"
+  },
+  {
+    "id": "3cd76c7d-3420-4224-98f4-9a81593a3b02",
+    "sku": "GAR-MAI-COR-674",
+    "name": "Maiô manga longa",
+    "marca": "GarmuKids",
+    "cor": "corações",
+    "fullDescription": "GarmuKids - corações"
+  },
+  {
+    "id": "fbaf9aa9-8a43-42e9-98b3-2c6b273e8e44",
+    "sku": "BRA-PIJA-AZU-379",
+    "name": "Pijama brilha escuro algodão",
+    "marca": "Brandili",
+    "cor": "azul claro",
+    "fullDescription": "Brandili - azul claro"
+  },
+  {
+    "id": "59c67613-b896-4f44-beb5-1bbe6df2f8ce",
+    "sku": "BRA-PIJA-AZU-787",
+    "name": "Pijama brilha escuro algodão",
+    "marca": "Brandili",
+    "cor": "azul escuro",
+    "fullDescription": "Brandili - azul escuro"
+  },
+  {
+    "id": "421e6895-d222-4921-b4bc-374d88be3209",
+    "sku": "BRA-PIJA-CIN-226",
+    "name": "Pijama brilha escuro algodão",
+    "marca": "Brandili",
+    "cor": "cinza",
+    "fullDescription": "Brandili - cinza"
+  },
+  {
+    "id": "7e40ada5-b22c-43ec-8ca3-df1066320ce2",
+    "sku": "BRA-PIJA-ROS-602",
+    "name": "Pijama brilha escuro algodão",
+    "marca": "Brandili",
+    "cor": "rosa claro",
+    "fullDescription": "Brandili - rosa claro"
+  },
+  {
+    "id": "b12c7b9a-d700-4ed4-937e-6e0186497955",
+    "sku": "BRA-PIJA-ROS-190",
+    "name": "Pijama brilha escuro algodão",
+    "marca": "Brandili",
+    "cor": "rosa escuro",
+    "fullDescription": "Brandili - rosa escuro"
+  },
+  {
+    "id": "664013c1-7ae4-460c-a918-e95ceb76a6d2",
+    "sku": "BRA-PIJA-VER-331",
+    "name": "Pijama brilha escuro algodão",
+    "marca": "Brandili",
+    "cor": "verde",
+    "fullDescription": "Brandili - verde"
+  },
+  {
+    "id": "bd6d0dd5-51f9-40f6-a8f9-eb75365599ea",
+    "sku": "LB-PIJA-HEL-811",
+    "name": "Pijama manga curta - fem",
+    "marca": "LB Pijamas",
+    "cor": "Hello Kitty",
+    "fullDescription": "LB Pijamas - Hello Kitty"
+  },
+  {
+    "id": "e415890f-fa88-4335-9d54-5bad410825f5",
+    "sku": "LB-PIJA-PAN-511",
+    "name": "Pijama manga curta - fem",
+    "marca": "LB Pijamas",
+    "cor": "Panda colorido",
+    "fullDescription": "LB Pijamas - Panda colorido"
+  },
+  {
+    "id": "585fd2a9-c8a0-4a45-a129-1e6c7ed405d9",
+    "sku": "LB-PIJA-MIN-892",
+    "name": "Pijama manga curta - masc",
+    "marca": "LB Pijamas",
+    "cor": "Minions",
+    "fullDescription": "LB Pijamas - Minions"
+  },
+  {
+    "id": "68b09489-8975-48a4-9965-5531d44bca2a",
+    "sku": "LB-PIJA-SON-194",
+    "name": "Pijama manga curta - masc",
+    "marca": "LB Pijamas",
+    "cor": "sonic raio",
+    "fullDescription": "LB Pijamas - sonic raio"
+  },
+  {
+    "id": "46cb285b-360c-46c0-a02d-a8a566ce30a0",
+    "sku": "LB-PIJA-DIV-265",
+    "name": "Pijama manga longa - fem",
+    "marca": "LB Pijamas",
+    "cor": "Divertidamente",
+    "fullDescription": "LB Pijamas - Divertidamente"
+  },
+  {
+    "id": "22585fbc-6843-47fd-972e-881b018733d8",
+    "sku": "LB-PIJA-HEL-601",
+    "name": "Pijama manga longa - fem",
+    "marca": "LB Pijamas",
+    "cor": "Hello Kitty",
+    "fullDescription": "LB Pijamas - Hello Kitty"
+  },
+  {
+    "id": "e1f562c7-e878-4ea2-a82c-9d6700dd5455",
+    "sku": "LB-PIJA-LHA-094",
+    "name": "Pijama manga longa - fem",
+    "marca": "LB Pijamas",
+    "cor": "Lhama",
+    "fullDescription": "LB Pijamas - Lhama"
+  },
+  {
+    "id": "c26f78e8-1c91-4b96-8fef-8ccbc92ca65b",
+    "sku": "LB-PIJA-PAN-598",
+    "name": "Pijama manga longa - fem",
+    "marca": "LB Pijamas",
+    "cor": "Panda colorido",
+    "fullDescription": "LB Pijamas - Panda colorido"
+  },
+  {
+    "id": "be84f0f8-3c0a-4fe2-ae8c-0a3405905992",
+    "sku": "LB-PIJA-PAT-156",
+    "name": "Pijama manga longa - fem",
+    "marca": "LB Pijamas",
+    "cor": "Patrulha canina feminino",
+    "fullDescription": "LB Pijamas - Patrulha canina feminino"
+  },
+  {
+    "id": "0e1d304d-bd52-4eec-a9ed-33acf38eb33c",
+    "sku": "LB-PIJA-STI-234",
+    "name": "Pijama manga longa - fem",
+    "marca": "LB Pijamas",
+    "cor": "Stitch antigo",
+    "fullDescription": "LB Pijamas - Stitch antigo"
+  },
+  {
+    "id": "cc8df537-d974-46c1-a302-06c38098917e",
+    "sku": "LB-PIJA-STI-081",
+    "name": "Pijama manga longa - fem",
+    "marca": "LB Pijamas",
+    "cor": "Stitch coração",
+    "fullDescription": "LB Pijamas - Stitch coração"
+  },
+  {
+    "id": "e4f58072-5e02-45e7-b90b-5d64d9f0a40c",
+    "sku": "LB-PIJA-UNI-684",
+    "name": "Pijama manga longa - fem",
+    "marca": "LB Pijamas",
+    "cor": "Unicórnio cantora",
+    "fullDescription": "LB Pijamas - Unicórnio cantora"
+  },
+  {
+    "id": "7313b492-3bda-4c2c-a34e-84ef6db32b7f",
+    "sku": "LB-PIJA-CAC-156",
+    "name": "Pijama manga longa - masc",
+    "marca": "LB Pijamas",
+    "cor": "Cachorrinho",
+    "fullDescription": "LB Pijamas - Cachorrinho"
+  },
+  {
+    "id": "9e11100c-5e01-45ea-9b57-5c321f3dfba9",
+    "sku": "LB-PIJA-MAR-596",
+    "name": "Pijama manga longa - masc",
+    "marca": "LB Pijamas",
+    "cor": "Mario antigo",
+    "fullDescription": "LB Pijamas - Mario antigo"
+  },
+  {
+    "id": "a9f99300-d0f9-4132-90b2-3d59ab62facd",
+    "sku": "LB-PIJA-SMU-284",
+    "name": "Pijama manga longa - masc",
+    "marca": "LB Pijamas",
+    "cor": "Smurf",
+    "fullDescription": "LB Pijamas - Smurf"
+  },
+  {
+    "id": "88032937-57bb-4e7c-8a9a-90092313b444",
+    "sku": "LB-PIJA-CAR-627",
+    "name": "Pijama manga longa - masc",
+    "marca": "LB Pijamas",
+    "cor": "carros",
+    "fullDescription": "LB Pijamas - carros"
+  },
+  {
+    "id": "61b9c45c-5e60-4c7e-864f-cc8ca701189a",
+    "sku": "LB-PIJA-MON-095",
+    "name": "Pijama manga longa - masc",
+    "marca": "LB Pijamas",
+    "cor": "monstrinho azul",
+    "fullDescription": "LB Pijamas - monstrinho azul"
+  },
+  {
+    "id": "9a75ec27-810f-4827-b32a-30f85f1a2446",
+    "sku": "LB-PIJA-PEQ-596",
+    "name": "Pijama manga longa - masc",
+    "marca": "LB Pijamas",
+    "cor": "pequenos heróis",
+    "fullDescription": "LB Pijamas - pequenos heróis"
+  },
+  {
+    "id": "c5e188a8-3fea-45a0-9f9c-21d25558434d",
+    "sku": "LB-PIJA-SUP-580",
+    "name": "Pijama manga longa - masc",
+    "marca": "LB Pijamas",
+    "cor": "super mario",
+    "fullDescription": "LB Pijamas - super mario"
+  },
+  {
+    "id": "837596bb-1576-449f-820e-58176b577946",
+    "sku": "BRA-PIJA-CAL-954",
+    "name": "Pijama moletom",
+    "marca": "Brandili",
+    "cor": "calça rosa",
+    "fullDescription": "Brandili - calça rosa"
+  },
+  {
+    "id": "2aead881-c1f4-4c63-8827-1bb3e77fc435",
+    "sku": "BRA-PIJA-CAL-645",
+    "name": "Pijama moletom",
+    "marca": "Brandili",
+    "cor": "calça verde",
+    "fullDescription": "Brandili - calça verde"
+  },
+  {
+    "id": "2cd265bb-4b73-4286-8ad7-233d9f0e1ce6",
+    "sku": "BRA-PIJA-CAL-ROS-474",
+    "name": "Pijama moletom - brilha no escuro - calça rosa",
+    "marca": "",
+    "cor": "sem cor",
+    "fullDescription": ""
+  },
+  {
+    "id": "4201fa45-3592-485e-ab31-b2fb7b518aa5",
+    "sku": "BRA-PIJA-CAL-474",
+    "name": "Pijama moletom - brilha no escuro - calça verde",
+    "marca": "Brandili",
+    "cor": "calça verde",
+    "fullDescription": "Brandili - calça verde"
+  },
+  {
+    "id": "738f27a6-081f-4f66-95e2-9c1b0f8d7398",
+    "sku": "BRA-PIJA-ROS-795",
+    "name": "Pijama soft poá",
+    "marca": "Brandili",
+    "cor": "rosa",
+    "fullDescription": "Brandili - rosa"
+  },
+  {
+    "id": "96a33533-9a50-426d-a604-55e0174adf36",
+    "sku": "IND-REGA-BRA-487",
+    "name": "Regata",
+    "marca": "Individuo",
+    "cor": "branco",
+    "fullDescription": "Individuo - branco"
+  },
+  {
+    "id": "5bebf613-298e-4458-a0ac-c5dfc3c8640a",
+    "sku": "UMD-REGA-AMA-625",
+    "name": "Regata",
+    "marca": "Umdois",
+    "cor": "amarelo bb",
+    "fullDescription": "Umdois - amarelo bb"
+  },
+  {
+    "id": "bbebc841-4c2f-4af2-9d97-defffebad057",
+    "sku": "UMD-REGA-AMA-447",
+    "name": "Regata",
+    "marca": "Umdois",
+    "cor": "amarelo verão",
+    "fullDescription": "Umdois - amarelo verão"
+  },
+  {
+    "id": "0b92c3c6-5e72-4a4a-8a6e-620fbd5678ec",
+    "sku": "UMD-REGA-AZU-149",
+    "name": "Regata",
+    "marca": "Umdois",
+    "cor": "azul bb",
+    "fullDescription": "Umdois - azul bb"
+  },
+  {
+    "id": "75625b11-77da-4765-913e-dfe4c27bae66",
+    "sku": "UMD-REGA-AZU-376",
+    "name": "Regata",
+    "marca": "Umdois",
+    "cor": "azul claro",
+    "fullDescription": "Umdois - azul claro"
+  },
+  {
+    "id": "d705b994-e6de-4c9c-a40c-fdbade1d4b1e",
+    "sku": "UMD-REGA-LAR-624",
+    "name": "Regata",
+    "marca": "Umdois",
+    "cor": "laranja claro",
+    "fullDescription": "Umdois - laranja claro"
+  },
+  {
+    "id": "75426201-e25d-4b2b-9d3c-20c773367d1c",
+    "sku": "UMD-REGA-LAR-966",
+    "name": "Regata",
+    "marca": "Umdois",
+    "cor": "laranja escuro",
+    "fullDescription": "Umdois - laranja escuro"
+  },
+  {
+    "id": "a1f7b9e5-c0b4-4d78-884b-b851bb139bca",
+    "sku": "UMD-REGA-VER-985",
+    "name": "Regata",
+    "marca": "Umdois",
+    "cor": "verde claro",
+    "fullDescription": "Umdois - verde claro"
+  },
+  {
+    "id": "520cc7de-e6f4-4a64-8f96-81b47160a291",
+    "sku": "UMD-REGA-VER-649",
+    "name": "Regata",
+    "marca": "Umdois",
+    "cor": "verde verão",
+    "fullDescription": "Umdois - verde verão"
+  },
+  {
+    "id": "7c9d840b-38d9-4a6d-9e38-14f3d00b3cf6",
+    "sku": "GOR-SHOR-VER-236",
+    "name": "Short linho",
+    "marca": "Gorila",
+    "cor": "verde",
+    "fullDescription": "Gorila - verde"
+  },
+  {
+    "id": "c4b781f0-90ed-43f3-bbb6-a1279d4ce6d1",
+    "sku": "UMD-SHOR-CIN-768",
+    "name": "Short mauricinho",
+    "marca": "Umdois",
+    "cor": "cinza claro",
+    "fullDescription": "Umdois - cinza claro"
+  },
+  {
+    "id": "1b550344-a98b-4e84-bbb9-90876c270036",
+    "sku": "PN-SHOR-COL-431",
+    "name": "Short mauricinho listra",
+    "marca": "Pônei",
+    "cor": "colorido",
+    "fullDescription": "Pônei - colorido"
+  },
+  {
+    "id": "e284bea0-3aee-4884-8ce6-800ebe8cf21e",
+    "sku": "GOR-SHOR-DIN-395",
+    "name": "Short moletom estampado",
+    "marca": "Gorila",
+    "cor": "dinos verde",
+    "fullDescription": "Gorila - dinos verde"
+  },
+  {
+    "id": "c80eeb4d-ca24-4ac2-86ad-9b21164540e6",
+    "sku": "GOR-SHOR-SAF-506",
+    "name": "Short moletom estampado",
+    "marca": "Gorila",
+    "cor": "safari",
+    "fullDescription": "Gorila - safari"
+  },
+  {
+    "id": "5c3de421-0c2b-4290-9cbc-9677f3edb85c",
+    "sku": "GLE-SHOR-LIL-398",
+    "name": "Short moletom feminino",
+    "marca": "Glebri",
+    "cor": "lilás",
+    "fullDescription": "Glebri - lilás"
+  },
+  {
+    "id": "0ebd1db5-08a3-43ee-bd52-dc749364d4e6",
+    "sku": "GLE-SHOR-ROS-447",
+    "name": "Short moletom feminino",
+    "marca": "Glebri",
+    "cor": "rosa claro",
+    "fullDescription": "Glebri - rosa claro"
+  },
+  {
+    "id": "ea95f8c3-048c-45f3-bf1a-3558f031df1f",
+    "sku": "GLE-SHOR-ROS-064",
+    "name": "Short moletom feminino",
+    "marca": "Glebri",
+    "cor": "rosa pink",
+    "fullDescription": "Glebri - rosa pink"
+  },
+  {
+    "id": "112920a4-8094-4610-bbc5-5e29d89f5b22",
+    "sku": "GLE-SHOR-VER-341",
+    "name": "Short moletom feminino",
+    "marca": "Glebri",
+    "cor": "verde",
+    "fullDescription": "Glebri - verde"
+  },
+  {
+    "id": "2edcdaba-4521-4e51-8e89-859267a1b277",
+    "sku": "FR-SHOR-AZU-583",
+    "name": "Short moletom liso",
+    "marca": "FR Kids",
+    "cor": "azul petróleo",
+    "fullDescription": "FR Kids - azul petróleo"
+  },
+  {
+    "id": "16c74b6f-09bf-416a-b853-a38bd4c7a4ae",
+    "sku": "FR-SHOR-MAR-591",
+    "name": "Short moletom liso",
+    "marca": "FR Kids",
+    "cor": "marrom",
+    "fullDescription": "FR Kids - marrom"
+  },
+  {
+    "id": "f7dee5e8-2b76-42d8-b43a-b04b02501c43",
+    "sku": "FR-SHOR-PRE-260",
+    "name": "Short moletom liso",
+    "marca": "FR Kids",
+    "cor": "preto",
+    "fullDescription": "FR Kids - preto"
+  },
+  {
+    "id": "352c80a6-062d-4ae2-8751-6e0dc858ab74",
+    "sku": "FR-SHOR-VER-147",
+    "name": "Short moletom liso",
+    "marca": "FR Kids",
+    "cor": "verde",
+    "fullDescription": "FR Kids - verde"
+  },
+  {
+    "id": "bfcf9578-e458-473c-912a-46c596011b3e",
+    "sku": "GOR-SHOR-AZU-395",
+    "name": "Short moletom liso",
+    "marca": "Gorila",
+    "cor": "azul bic",
+    "fullDescription": "Gorila - azul bic"
+  },
+  {
+    "id": "d7cf302b-a7f3-469f-a94a-b53bbca139e6",
+    "sku": "GOR-SHOR-COB-665",
+    "name": "Short moletom liso",
+    "marca": "Gorila",
+    "cor": "cobre absolut",
+    "fullDescription": "Gorila - cobre absolut"
+  },
+  {
+    "id": "9790f7a0-5a5b-4c25-a45d-11bd22786cf1",
+    "sku": "IND-SHOR-CAF-368",
+    "name": "Short moletom liso",
+    "marca": "Individuo",
+    "cor": "café com leite",
+    "fullDescription": "Individuo - café com leite"
+  },
+  {
+    "id": "2b5bdf43-0a10-4a45-b4d2-e2e99d9d811f",
+    "sku": "UMD-SHOR-AZU-248",
+    "name": "Short moletom liso",
+    "marca": "Umdois",
+    "cor": "azul céu",
+    "fullDescription": "Umdois - azul céu"
+  },
+  {
+    "id": "48005187-f638-46fb-8e71-1f49ebe7f267",
+    "sku": "GLE-SHOR-GAT-718",
+    "name": "Short saia moletom estampado",
+    "marca": "Glebri",
+    "cor": "gatinha",
+    "fullDescription": "Glebri - gatinha"
+  },
+  {
+    "id": "afc5c3e5-44de-4205-8357-1ea38bb907b4",
+    "sku": "GLE-SHOR-ROS-661",
+    "name": "Short saia moletom liso",
+    "marca": "Glebri",
+    "cor": "rosa pink",
+    "fullDescription": "Glebri - rosa pink"
+  },
+  {
+    "id": "26b32080-04e1-4588-8d97-2ef9a6067e0e",
+    "sku": "GLE-SHOR-VER-108",
+    "name": "Short saia moletom liso",
+    "marca": "Glebri",
+    "cor": "vermelho",
+    "fullDescription": "Glebri - vermelho"
+  },
+  {
+    "id": "7aff2e00-fd07-43bc-860c-7f66e178d567",
+    "sku": "TIG-SHOR-COQ-600",
+    "name": "Short tactél estampado",
+    "marca": "Tigrom",
+    "cor": "coqueiros",
+    "fullDescription": "Tigrom - coqueiros"
+  },
+  {
+    "id": "11137e5c-5459-4653-9b26-0759cc03901e",
+    "sku": "TIG-SHOR-FLO-418",
+    "name": "Short tactél estampado",
+    "marca": "Tigrom",
+    "cor": "floresta",
+    "fullDescription": "Tigrom - floresta"
+  },
+  {
+    "id": "2c52cb2b-d7d2-495a-b392-4fa7aab6e7f6",
+    "sku": "TIG-SHOR-MAT-462",
+    "name": "Short tactél estampado",
+    "marca": "Tigrom",
+    "cor": "mata atlântica",
+    "fullDescription": "Tigrom - mata atlântica"
+  },
+  {
+    "id": "665c95a4-fb8e-47f3-8aa8-6f59295bd2aa",
+    "sku": "TIG-SHOR-OND-967",
+    "name": "Short tactél estampado",
+    "marca": "Tigrom",
+    "cor": "ondas",
+    "fullDescription": "Tigrom - ondas"
+  },
+  {
+    "id": "7db05f37-6597-4153-bd61-d619629e5846",
+    "sku": "IND-SHOR-AZU-199",
+    "name": "Short tactél liso",
+    "marca": "Individuo",
+    "cor": "azul petróleo",
+    "fullDescription": "Individuo - azul petróleo"
+  },
+  {
+    "id": "650bf3f5-7c5a-47b8-9d70-7ae9097ab924",
+    "sku": "IND-SHOR-PRE-571",
+    "name": "Short tactél liso",
+    "marca": "Individuo",
+    "cor": "preto",
+    "fullDescription": "Individuo - preto"
+  },
+  {
+    "id": "8d2ec84d-01e8-4478-a443-ca35a2de285b",
+    "sku": "TIG-SHOR-AZU-143",
+    "name": "Short tactél liso",
+    "marca": "Tigrom",
+    "cor": "azul petróleo",
+    "fullDescription": "Tigrom - azul petróleo"
+  },
+  {
+    "id": "7d7adf69-1a9c-4ae4-b372-4bea406ee9d0",
+    "sku": "BRA-VEST-ROS-070",
+    "name": "Vestido Mundi",
+    "marca": "Brandili",
+    "cor": "rosa proteção uv",
+    "fullDescription": "Brandili - rosa proteção uv"
+  },
+  {
+    "id": "404fbd0e-576c-4087-bca5-cf380ce7272e",
+    "sku": "BRA-VEST-TER-272",
+    "name": "Vestido Mundi",
+    "marca": "Brandili",
+    "cor": "terra cota",
+    "fullDescription": "Brandili - terra cota"
+  },
+  {
+    "id": "bda3da27-cc3a-4f61-ad25-7b7adcfcdb77",
+    "sku": "FAC-VEST-ROS-855",
+    "name": "Vestido lane xadrez",
+    "marca": "Faceirinha",
+    "cor": "rosa",
+    "fullDescription": "Faceirinha - rosa"
+  },
+  {
+    "id": "7fd10e87-03bb-4843-8f9a-3831d061e298",
+    "sku": "BRA-VEST-ROS-509",
+    "name": "Vestido ribana",
+    "marca": "Brandili",
+    "cor": "rosa claro",
+    "fullDescription": "Brandili - rosa claro"
+  },
+  {
+    "id": "ccf4f48a-230d-4a3b-8131-f6824097d8c9",
+    "sku": "BRA-VEST-ROS-589",
+    "name": "Vestido ribana",
+    "marca": "Brandili",
+    "cor": "rosa pink",
+    "fullDescription": "Brandili - rosa pink"
+  },
+  {
+    "id": "0a82cba7-3717-4730-9cfe-447e8385df37",
+    "sku": "BRA-VEST-VER-648",
+    "name": "Vestido ribana",
+    "marca": "Brandili",
+    "cor": "verde",
+    "fullDescription": "Brandili - verde"
+  },
+  {
+    "id": "138e3cbf-6eaf-42cd-a778-1a9cc256525b",
+    "sku": "BRA-VEST-AMA-535",
+    "name": "Vestido tres cores",
+    "marca": "Brandili",
+    "cor": "amarelo neon",
+    "fullDescription": "Brandili - amarelo neon"
+  },
+  {
+    "id": "4a7674d8-f797-4aa5-8e62-08d8de287092",
+    "sku": "BRA-VEST-ROS-906",
+    "name": "Vestido tres cores",
+    "marca": "Brandili",
+    "cor": "rosa claro",
+    "fullDescription": "Brandili - rosa claro"
+  },
+  {
+    "id": "52de7648-a968-407e-ba10-320ffec31ca5",
+    "sku": "GAR-SUNG-LIS-864",
+    "name": "sunga praia",
+    "marca": "GarmuKids",
+    "cor": "listra azul",
+    "fullDescription": "GarmuKids - listra azul"
+  },
+  {
+    "id": "dd99b3c2-15a0-414f-9e9d-c32efa8ad67e",
+    "sku": "PEI-SUNG-GAL-653",
+    "name": "sunga praia",
+    "marca": "Peixote Kids",
+    "cor": "galaxia",
+    "fullDescription": "Peixote Kids - galaxia"
+  }
+]

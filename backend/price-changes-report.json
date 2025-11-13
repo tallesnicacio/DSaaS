@@ -1,0 +1,1278 @@
+{
+  "date": "2025-11-12T19:13:40.158Z",
+  "totalChanges": 159,
+  "changes": [
+    {
+      "name": "Leggin brilho lisa",
+      "description": "Brandili - rosa",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa polo manga longa",
+      "description": "Brandili - azul marinho",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom jogger feminina",
+      "description": "Brandili - rosa",
+      "oldPrice": "51.90",
+      "newPrice": "51.90",
+      "oldCost": "31.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa cotton brilho",
+      "description": "Brandili - rosa",
+      "oldPrice": "32.90",
+      "newPrice": "32.90",
+      "oldCost": "19.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusão moletom feminino",
+      "description": "Brandili - preto",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom",
+      "description": "Yooop - azul marinho",
+      "oldPrice": "52.90",
+      "newPrice": "52.90",
+      "oldCost": "31.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom jogger masculino",
+      "description": "Brandili - azul marinho",
+      "oldPrice": "51.90",
+      "newPrice": "51.90",
+      "oldCost": "31.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusão estampado",
+      "description": "Brandili - borboleta rosa",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "31.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto moletom Minie",
+      "description": "Brandili - rosa",
+      "oldPrice": "69.90",
+      "newPrice": "69.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Vestido Mundi",
+      "description": "Brandili - rosa proteção uv",
+      "oldPrice": "62.90",
+      "newPrice": "62.90",
+      "oldCost": "37.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Vestido ribana",
+      "description": "Brandili - verde",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Vestido tres cores",
+      "description": "Brandili - amarelo neon",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto regata cropped",
+      "description": "Brandili - amarelo neon short rosa",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conj. blusão/legging estampado",
+      "description": "Brandili - flor marrom",
+      "oldPrice": "82.90",
+      "newPrice": "82.90",
+      "oldCost": "49.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jardineira love",
+      "description": "Faceirinha - verde limão",
+      "oldPrice": "79.90",
+      "newPrice": "79.90",
+      "oldCost": "47.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom bolso",
+      "description": "Yooop - preto",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom smile",
+      "description": "Yooop - azul marinho",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conj. moletom estampado fem",
+      "description": "Yooop - preto de coração",
+      "oldPrice": "96.90",
+      "newPrice": "96.90",
+      "oldCost": "58.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom estampado fem",
+      "description": "Yooop - poá",
+      "oldPrice": "54.90",
+      "newPrice": "54.90",
+      "oldCost": "32.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom 3D",
+      "description": "Brandili - azul marinho dino",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta Corta vento",
+      "description": "Yooop - amarelo",
+      "oldPrice": "54.90",
+      "newPrice": "54.90",
+      "oldCost": "32.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom",
+      "description": "Umdois - bege",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta moletom",
+      "description": "Brandili - azul marinho",
+      "oldPrice": "52.90",
+      "newPrice": "52.90",
+      "oldCost": "31.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta puffer",
+      "description": "Brandili - preto",
+      "oldPrice": "99.90",
+      "newPrice": "99.90",
+      "oldCost": "59.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta matelada feminina",
+      "description": "Brandili - rosa",
+      "oldPrice": "109.90",
+      "newPrice": "109.90",
+      "oldCost": "65.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto longo liso",
+      "description": "OnKids - rosa",
+      "oldPrice": "72.90",
+      "newPrice": "72.90",
+      "oldCost": "43.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Cojunto térmico",
+      "description": "OnKids - rosa",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto moletom",
+      "description": "Brandili - Flamengo",
+      "oldPrice": "102.90",
+      "newPrice": "102.90",
+      "oldCost": "61.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta corta vento",
+      "description": "Brandili - Flamengo",
+      "oldPrice": "79.90",
+      "newPrice": "79.90",
+      "oldCost": "47.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa cropped",
+      "description": "Brandili - rosa neon",
+      "oldPrice": "34.90",
+      "newPrice": "34.90",
+      "oldCost": "20.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa básica licenciada",
+      "description": "Brandili - Flamengo",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa básica lisa fem",
+      "description": "Glebri - rosa seco",
+      "oldPrice": "29.90",
+      "newPrice": "29.90",
+      "oldCost": "17.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa divertida",
+      "description": "Minideia - sonic",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa divertida zíper",
+      "description": "Minideia - Monstros",
+      "oldPrice": "69.90",
+      "newPrice": "69.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa manga longa",
+      "description": "Brandili - Flamengo",
+      "oldPrice": "66.90",
+      "newPrice": "66.90",
+      "oldCost": "40.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa proteção UV",
+      "description": "GarmuKids - verde limão",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta corta vento Minecraft",
+      "description": "Brandili - Minecraft preto",
+      "oldPrice": "79.90",
+      "newPrice": "79.90",
+      "oldCost": "47.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga curta - masc",
+      "description": "LB Pijamas - sonic raio",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga curta - fem",
+      "description": "LB Pijamas - Panda colorido",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco tricot",
+      "description": "Yooop - marrom",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto blusa calça estampado",
+      "description": "OnKids - arco íris",
+      "oldPrice": "64.90",
+      "newPrice": "64.90",
+      "oldCost": "38.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto longo estampado",
+      "description": "OnKids - tum tum",
+      "oldPrice": "72.90",
+      "newPrice": "72.90",
+      "oldCost": "43.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto curto estampado",
+      "description": "OnKids - frutaria",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short saia moletom liso",
+      "description": "Glebri - rosa pink",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short saia moletom estampado",
+      "description": "Glebri - gatinha",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto short saia Yasmin",
+      "description": "Faceirinha - Hello Kitty pink",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Vestido lane xadrez",
+      "description": "Faceirinha - rosa",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Macaquinho",
+      "description": "MinhaMenina - xadrez",
+      "oldPrice": "74.90",
+      "newPrice": "74.90",
+      "oldCost": "44.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto cropped short",
+      "description": "MinhaMenina - arco íris coração",
+      "oldPrice": "74.90",
+      "newPrice": "74.90",
+      "oldCost": "44.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto praia masculino",
+      "description": "Peixote Kids - zoologico",
+      "oldPrice": "92.90",
+      "newPrice": "92.90",
+      "oldCost": "55.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "sunga praia",
+      "description": "Peixote Kids - galaxia",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto praia feminino",
+      "description": "GarmuKids - Mulher maravilha",
+      "oldPrice": "69.90",
+      "newPrice": "69.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Maiô de alça",
+      "description": "GarmuKids - frutas",
+      "oldPrice": "69.90",
+      "newPrice": "69.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto 3 peças praia",
+      "description": "GarmuKids - Stitch balão rosa",
+      "oldPrice": "79.90",
+      "newPrice": "79.90",
+      "oldCost": "47.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Maiô manga longa",
+      "description": "GarmuKids - corações",
+      "oldPrice": "76.90",
+      "newPrice": "76.90",
+      "oldCost": "46.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conj. tactel regata",
+      "description": "Fump - animais",
+      "oldPrice": "74.90",
+      "newPrice": "74.90",
+      "oldCost": "44.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conj. bolso listras",
+      "description": "Fump - verde",
+      "oldPrice": "89.90",
+      "newPrice": "89.90",
+      "oldCost": "53.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conj. moletom estampado",
+      "description": "Individuo - foguete",
+      "oldPrice": "96.90",
+      "newPrice": "96.90",
+      "oldCost": "58.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - fem",
+      "description": "LB Pijamas - Patrulha canina feminino",
+      "oldPrice": "49.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - masc",
+      "description": "LB Pijamas - pequenos heróis",
+      "oldPrice": "49.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa listrada cotton",
+      "description": "Individuo - verde petróleo",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Camisa básica",
+      "description": "FR Kids - goiaba",
+      "oldPrice": "34.90",
+      "newPrice": "34.90",
+      "oldCost": "20.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama brilha escuro algodão",
+      "description": "Brandili - rosa claro",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conj. moletom leggin estrelas",
+      "description": "Brandili - casaco rosa",
+      "oldPrice": "62.90",
+      "newPrice": "62.90",
+      "oldCost": "58.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama brilha escuro algodão",
+      "description": "Brandili - verde",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama brilha escuro algodão",
+      "description": "Brandili - azul escuro",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama brilha escuro algodão",
+      "description": "Brandili - azul claro",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama brilha escuro algodão",
+      "description": "Brandili - cinza",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom liso",
+      "description": "Umdois - azul céu",
+      "oldPrice": "43.90",
+      "newPrice": "43.90",
+      "oldCost": "26.34",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom estampado",
+      "description": "Gorila - dinos verde",
+      "oldPrice": "48.90",
+      "newPrice": "48.90",
+      "oldCost": "29.34",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short mauricinho",
+      "description": "Umdois - cinza claro",
+      "oldPrice": "66.90",
+      "newPrice": "66.90",
+      "oldCost": "40.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short linho",
+      "description": "Gorila - verde",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama moletom",
+      "description": "Brandili - calça rosa",
+      "oldPrice": "69.90",
+      "newPrice": "49.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Bermuda brim com torçal",
+      "description": "Individuo - verde arruda",
+      "oldPrice": "66.90",
+      "newPrice": "66.90",
+      "oldCost": "40.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama moletom",
+      "description": "Brandili - calça verde",
+      "oldPrice": "69.90",
+      "newPrice": "49.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Leggin brilho lisa",
+      "description": "Brandili - azul marinho",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Leggin estampada",
+      "description": "Brandili - preta com flor",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom",
+      "description": "Umdois - bege",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom",
+      "description": "Umdois - preto",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom",
+      "description": "Yooop - verde",
+      "oldPrice": "52.90",
+      "newPrice": "52.90",
+      "oldCost": "31.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom",
+      "description": "Yooop - amarelo",
+      "oldPrice": "52.90",
+      "newPrice": "52.90",
+      "oldCost": "31.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom jogger feminina",
+      "description": "Brandili - preto",
+      "oldPrice": "51.90",
+      "newPrice": "51.90",
+      "oldCost": "31.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom jogger masculino",
+      "description": "Brandili - azul claro",
+      "oldPrice": "51.90",
+      "newPrice": "51.90",
+      "oldCost": "31.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom jogger masculino",
+      "description": "Brandili - preto",
+      "oldPrice": "51.90",
+      "newPrice": "51.90",
+      "oldCost": "31.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusão estampado",
+      "description": "Brandili - flor marrom",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "31.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Vestido Mundi",
+      "description": "Brandili - terra cota",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Vestido ribana",
+      "description": "Brandili - rosa pink",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Vestido ribana",
+      "description": "Brandili - rosa claro",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Vestido tres cores",
+      "description": "Brandili - rosa claro",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jardineira love",
+      "description": "Faceirinha - terra cota",
+      "oldPrice": "79.90",
+      "newPrice": "79.90",
+      "oldCost": "47.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jardineira love",
+      "description": "Faceirinha - rosa pink",
+      "oldPrice": "79.90",
+      "newPrice": "79.90",
+      "oldCost": "47.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom bolso",
+      "description": "Yooop - coral e amarelo",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom estampado fem",
+      "description": "Yooop - onça pink",
+      "oldPrice": "54.90",
+      "newPrice": "54.90",
+      "oldCost": "32.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom",
+      "description": "Umdois - terra cota",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom",
+      "description": "Umdois - azul marinho",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Casaco moletom",
+      "description": "Umdois - preto",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta moletom",
+      "description": "Brandili - preto",
+      "oldPrice": "52.90",
+      "newPrice": "52.90",
+      "oldCost": "31.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta puffer",
+      "description": "Brandili - azul marinho",
+      "oldPrice": "99.90",
+      "newPrice": "99.90",
+      "oldCost": "59.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta puffer",
+      "description": "Brandili - rosa",
+      "oldPrice": "99.90",
+      "newPrice": "99.90",
+      "oldCost": "59.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta matelada feminina",
+      "description": "Brandili - bege",
+      "oldPrice": "109.90",
+      "newPrice": "109.90",
+      "oldCost": "65.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Cojunto térmico",
+      "description": "OnKids - azul marinho",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Jaqueta moletom",
+      "description": "Brandili - Flamengo",
+      "oldPrice": "89.90",
+      "newPrice": "89.90",
+      "oldCost": "53.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - masc",
+      "description": "LB Pijamas - Mario antigo",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - masc",
+      "description": "LB Pijamas - carros",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - masc",
+      "description": "LB Pijamas - monstrinho azul",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - masc",
+      "description": "LB Pijamas - super mario",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - masc",
+      "description": "LB Pijamas - Cachorrinho",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga curta - masc",
+      "description": "LB Pijamas - Minions",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - masc",
+      "description": "LB Pijamas - Smurf",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - fem",
+      "description": "LB Pijamas - Stitch coração",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom",
+      "description": "Umdois - terra cota",
+      "oldPrice": "56.90",
+      "newPrice": "56.90",
+      "oldCost": "34.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa divertida",
+      "description": "Minideia - Ninja",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - fem",
+      "description": "LB Pijamas - Stitch antigo",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - fem",
+      "description": "LB Pijamas - Divertidamente",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - fem",
+      "description": "LB Pijamas - Hello Kitty",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - fem",
+      "description": "LB Pijamas - Unicórnio cantora",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - fem",
+      "description": "LB Pijamas - Lhama",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga longa - fem",
+      "description": "LB Pijamas - Panda colorido",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama manga curta - fem",
+      "description": "LB Pijamas - Hello Kitty",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conj. moletom estampado fem",
+      "description": "Yooop - poá",
+      "oldPrice": "96.90",
+      "newPrice": "96.90",
+      "oldCost": "58.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto longo estampado",
+      "description": "OnKids - Flowers",
+      "oldPrice": "72.90",
+      "newPrice": "72.90",
+      "oldCost": "43.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto longo estampado",
+      "description": "OnKids - Planeta flor",
+      "oldPrice": "72.90",
+      "newPrice": "72.90",
+      "oldCost": "43.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto curto estampado",
+      "description": "OnKids - love",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Cropped estampado",
+      "description": "Glebri - gatinha",
+      "oldPrice": "32.90",
+      "newPrice": "32.90",
+      "oldCost": "19.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Cropped estampado",
+      "description": "Glebri - smile",
+      "oldPrice": "32.90",
+      "newPrice": "32.90",
+      "oldCost": "19.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom feminino",
+      "description": "Glebri - rosa claro",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto short saia Yasmin",
+      "description": "Faceirinha - Lilás",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto praia masculino",
+      "description": "Peixote Kids - savana",
+      "oldPrice": "92.90",
+      "newPrice": "92.90",
+      "oldCost": "55.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto praia masculino",
+      "description": "GarmuKids - power carros",
+      "oldPrice": "72.90",
+      "newPrice": "72.90",
+      "oldCost": "43.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto praia masculino",
+      "description": "GarmuKids - shark listras",
+      "oldPrice": "72.90",
+      "newPrice": "72.90",
+      "oldCost": "43.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "sunga praia",
+      "description": "GarmuKids - listra azul",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto 3 peças praia",
+      "description": "GarmuKids - Lilo e Stitch",
+      "oldPrice": "79.90",
+      "newPrice": "79.90",
+      "oldCost": "47.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto 3 peças praia",
+      "description": "GarmuKids - Sereia",
+      "oldPrice": "76.90",
+      "newPrice": "76.90",
+      "oldCost": "46.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Maiô de alça",
+      "description": "GarmuKids - corações",
+      "oldPrice": "69.90",
+      "newPrice": "69.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto praia feminino",
+      "description": "GarmuKids - Stitch",
+      "oldPrice": "69.90",
+      "newPrice": "69.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa divertida",
+      "description": "Minideia - Tartaruga ninja",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa listrada cotton",
+      "description": "Individuo - Verde off",
+      "oldPrice": "59.90",
+      "newPrice": "59.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom liso",
+      "description": "Gorila - azul bic",
+      "oldPrice": "48.90",
+      "newPrice": "48.90",
+      "oldCost": "29.34",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom liso",
+      "description": "Individuo - café com leite",
+      "oldPrice": "48.90",
+      "newPrice": "48.90",
+      "oldCost": "29.34",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom liso",
+      "description": "FR Kids - preto",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom liso",
+      "description": "FR Kids - marrom",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom liso",
+      "description": "FR Kids - azul petróleo",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom liso",
+      "description": "FR Kids - verde",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short moletom estampado",
+      "description": "Gorila - safari",
+      "oldPrice": "48.90",
+      "newPrice": "48.90",
+      "oldCost": "29.34",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Short tactél liso",
+      "description": "Individuo - preto",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "29.94",
+      "newCost": "25.00"
+    },
+    {
+      "name": "Regata",
+      "description": "Umdois - azul claro",
+      "oldPrice": "34.90",
+      "newPrice": "34.90",
+      "oldCost": "20.94",
+      "newCost": "20.00"
+    },
+    {
+      "name": "Regata",
+      "description": "Umdois - verde verão",
+      "oldPrice": "34.90",
+      "newPrice": "34.90",
+      "oldCost": "20.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Calça moletom jogger feminina",
+      "description": "Brandili - lilás",
+      "oldPrice": "51.90",
+      "newPrice": "51.90",
+      "oldCost": "31.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conj. moletom leggin estrelas",
+      "description": "Brandili - casaco azul",
+      "oldPrice": "62.90",
+      "newPrice": "62.90",
+      "oldCost": "58.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama brilha escuro algodão",
+      "description": "Brandili - rosa escuro",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Pijama soft poá",
+      "description": "Brandili - rosa",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "35.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto moletom dino",
+      "description": "Brandili - casaco preto",
+      "oldPrice": "49.90",
+      "newPrice": "49.90",
+      "oldCost": "43.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Conjunto moletom dino",
+      "description": "Brandili - casaco cinza",
+      "oldPrice": "72.90",
+      "newPrice": "49.90",
+      "oldCost": "43.74",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Bermuda brim com torçal",
+      "description": "Individuo - areia claro",
+      "oldPrice": "66.90",
+      "newPrice": "66.90",
+      "oldCost": "40.14",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa básica lisa",
+      "description": "Gorila - preto",
+      "oldPrice": "39.90",
+      "newPrice": "39.90",
+      "oldCost": "23.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa básica lisa fem",
+      "description": "Glebri - rosa pink",
+      "oldPrice": "29.90",
+      "newPrice": "29.90",
+      "oldCost": "17.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusa cropped",
+      "description": "Brandili - preto",
+      "oldPrice": "34.90",
+      "newPrice": "34.90",
+      "oldCost": "20.94",
+      "newCost": "0.00"
+    },
+    {
+      "name": "Blusão moletom feminino",
+      "description": "Brandili - rosa",
+      "oldPrice": "69.90",
+      "newPrice": "49.90",
+      "oldCost": "41.94",
+      "newCost": "0.00"
+    }
+  ]
+}

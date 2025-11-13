@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Toaster } from 'react-hot-toast';
 import { AuthProvider, useAuth } from './contexts/AuthContext';
+import { CartProvider } from './contexts/CartContext';
 import Layout from './components/Layout';
 import Login from './pages/Login';
 import Register from './pages/Register';
@@ -10,6 +11,10 @@ import Orders from './pages/Orders';
 import Products from './pages/Products';
 import Suppliers from './pages/Suppliers';
 import SupplierPortal from './pages/SupplierPortal';
+import Home from './pages/public/Home';
+import Catalog from './pages/public/Catalog';
+import Checkout from './pages/public/Checkout';
+import TrackOrder from './pages/public/TrackOrder';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -20,7 +25,7 @@ const queryClient = new QueryClient({
   },
 });
 
-function PrivateRoute({ children }: { children: React.ReactNode }) {
+function PrivateRoute({ children, allowedRoles }: { children: React.ReactNode; allowedRoles?: string[] }) {
   const { user, loading } = useAuth();
 
   if (loading) {
@@ -31,7 +36,21 @@ function PrivateRoute({ children }: { children: React.ReactNode }) {
     );
   }
 
-  return user ? <>{children}</> : <Navigate to="/login" />;
+  if (!user) {
+    return <Navigate to="/login" />;
+  }
+
+  // If allowedRoles is specified, check if user has the required role
+  if (allowedRoles && !allowedRoles.includes(user.role)) {
+    // Redirect to appropriate page based on user role
+    if (user.role === 'SUPPLIER') {
+      return <Navigate to="/supplier-portal" />;
+    } else {
+      return <Navigate to="/dashboard" />;
+    }
+  }
+
+  return <>{children}</>;
 }
 
 function PublicRoute({ children }: { children: React.ReactNode }) {
@@ -51,56 +70,68 @@ function PublicRoute({ children }: { children: React.ReactNode }) {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <BrowserRouter>
+      <BrowserRouter
+        future={{
+          v7_startTransition: true,
+          v7_relativeSplatPath: true,
+        }}
+      >
         <AuthProvider>
-          <Toaster
-            position="top-right"
-            toastOptions={{
-              duration: 4000,
-              style: {
-                background: '#363636',
-                color: '#fff',
-              },
-              success: {
-                duration: 3000,
-                iconTheme: {
-                  primary: '#10b981',
-                  secondary: '#fff',
-                },
-              },
-              error: {
+          <CartProvider>
+            <Toaster
+              position="top-right"
+              toastOptions={{
                 duration: 4000,
-                iconTheme: {
-                  primary: '#ef4444',
-                  secondary: '#fff',
+                style: {
+                  background: '#363636',
+                  color: '#fff',
                 },
-              },
-            }}
-          />
-          <Routes>
-            {/* Public routes */}
-            <Route
-              path="/login"
-              element={
-                <PublicRoute>
-                  <Login />
-                </PublicRoute>
-              }
+                success: {
+                  duration: 3000,
+                  iconTheme: {
+                    primary: '#10b981',
+                    secondary: '#fff',
+                  },
+                },
+                error: {
+                  duration: 4000,
+                  iconTheme: {
+                    primary: '#ef4444',
+                    secondary: '#fff',
+                  },
+                },
+              }}
             />
-            <Route
-              path="/register"
-              element={
-                <PublicRoute>
-                  <Register />
-                </PublicRoute>
-              }
-            />
+            <Routes>
+              {/* Public Customer Routes (No Auth Required) */}
+              <Route path="/" element={<Home />} />
+              <Route path="/catalog" element={<Catalog />} />
+              <Route path="/checkout" element={<Checkout />} />
+              <Route path="/track/:hash" element={<TrackOrder />} />
 
-            {/* Private routes */}
+              {/* Public Auth Routes */}
+              <Route
+                path="/login"
+                element={
+                  <PublicRoute>
+                    <Login />
+                  </PublicRoute>
+                }
+              />
+              <Route
+                path="/register"
+                element={
+                  <PublicRoute>
+                    <Register />
+                  </PublicRoute>
+                }
+              />
+
+            {/* Admin routes */}
             <Route
-              path="/"
+              path="/dashboard"
               element={
-                <PrivateRoute>
+                <PrivateRoute allowedRoles={['ADMIN']}>
                   <Layout>
                     <Dashboard />
                   </Layout>
@@ -110,7 +141,7 @@ function App() {
             <Route
               path="/orders"
               element={
-                <PrivateRoute>
+                <PrivateRoute allowedRoles={['ADMIN']}>
                   <Layout>
                     <Orders />
                   </Layout>
@@ -120,7 +151,7 @@ function App() {
             <Route
               path="/products"
               element={
-                <PrivateRoute>
+                <PrivateRoute allowedRoles={['ADMIN']}>
                   <Layout>
                     <Products />
                   </Layout>
@@ -130,17 +161,19 @@ function App() {
             <Route
               path="/suppliers"
               element={
-                <PrivateRoute>
+                <PrivateRoute allowedRoles={['ADMIN']}>
                   <Layout>
                     <Suppliers />
                   </Layout>
                 </PrivateRoute>
               }
             />
+
+            {/* Supplier routes */}
             <Route
               path="/supplier-portal"
               element={
-                <PrivateRoute>
+                <PrivateRoute allowedRoles={['SUPPLIER']}>
                   <Layout>
                     <SupplierPortal />
                   </Layout>
@@ -148,9 +181,10 @@ function App() {
               }
             />
 
-            {/* 404 */}
-            <Route path="*" element={<Navigate to="/" />} />
-          </Routes>
+              {/* 404 */}
+              <Route path="*" element={<Navigate to="/" />} />
+            </Routes>
+          </CartProvider>
         </AuthProvider>
       </BrowserRouter>
     </QueryClientProvider>

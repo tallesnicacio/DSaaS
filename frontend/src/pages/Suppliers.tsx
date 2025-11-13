@@ -521,9 +521,9 @@ function SupplierDetailsModal({
 
   // Fetch supplier orders
   const { data: orders } = useQuery<Order[]>({
-    queryKey: ['orders', supplier.id],
+    queryKey: ['admin-orders', supplier.id],
     queryFn: async () => {
-      const response = await api.get('/orders');
+      const response = await api.get('/admin/orders');
       const allOrders = response.data;
       return allOrders.filter((order: Order) => order.supplierId === supplier.id);
     },

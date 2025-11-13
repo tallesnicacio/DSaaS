@@ -18,7 +18,7 @@ export function useFormValidation<T>(schema: z.ZodSchema<T>) {
     return { success: true, data: result.data };
   };
 
-  const validateField = (fieldName: string, value: any, allData: any) => {
+  const validateField = (fieldName: string, _value: any, allData: any) => {
     try {
       // Validate the entire object to get proper context
       const result = validateData(schema, allData);

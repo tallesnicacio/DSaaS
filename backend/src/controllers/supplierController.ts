@@ -8,7 +8,7 @@ export const getSuppliers = async (req: Request, res: Response): Promise<void> =
         _count: {
           select: {
             products: true,
-            orders: true,
+            orderItems: true,
           },
         },
       },
@@ -31,7 +31,7 @@ export const getSupplierById = async (req: Request, res: Response): Promise<void
         products: true,
         _count: {
           select: {
-            orders: true,
+            orderItems: true,
           },
         },
       },

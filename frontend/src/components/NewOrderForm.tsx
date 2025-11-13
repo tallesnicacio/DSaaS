@@ -3,7 +3,7 @@ import { useQuery, useMutation } from '@tanstack/react-query';
 import toast from 'react-hot-toast';
 import api from '../api/axios';
 import { Product, Supplier, ProductVariation } from '../types';
-import { FormInput, FormTextarea, FormSelect } from './FormInput';
+import { FormInput } from './FormInput';
 import { useFormValidation } from '../hooks/useFormValidation';
 import { orderSchema } from '../utils/validation';
 import { X, Plus, Trash2 } from 'lucide-react';

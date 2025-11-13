@@ -81,3 +81,6 @@ export const requireAdminOrSupplier = (
   }
   next();
 };
+
+// Alias para compatibilidade
+export const authenticateToken = authenticate;

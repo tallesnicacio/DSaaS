@@ -34,8 +34,8 @@ model User {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  supplier  Supplier? @relation(fields: [supplierId], references: [id])
-  orders    Order[]
+  supplier   Supplier?  @relation(fields: [supplierId], references: [id])
+  auditLogs  AuditLog[]
 
   @@map("users")
 }
@@ -45,6 +45,12 @@ enum Role {
   USER
   SUPPLIER  // Fornecedor
   STORE     // Loja/Cliente final
+}
+
+enum Gender {
+  MASCULINO
+  FEMININO
+  UNISSEX
 }
 
 model Supplier {
@@ -59,9 +65,9 @@ model Supplier {
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 
-  user     User?     @relation
-  products Product[]
-  orders   Order[]
+  user       User?       @relation
+  products   Product[]
+  orderItems OrderItem[]
 
   @@map("suppliers")
 }
@@ -74,12 +80,15 @@ model Product {
   price       Decimal  @db.Decimal(10, 2)
   cost        Decimal? @db.Decimal(10, 2)
   stock       Int      @default(0)
-  imageUrl    String?
+  imageUrl    String?  // Mantido para compatibilidade - imagem principal
   active      Boolean  @default(true)
   supplierId  String
 
   // Variation options
   hasVariations Boolean  @default(false)  // Se tem variações (cores/tamanhos)
+
+  // Gender classification
+  gender      Gender?  // MASCULINO, FEMININO, UNISSEX
 
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
@@ -87,78 +96,108 @@ model Product {
   supplier    Supplier           @relation(fields: [supplierId], references: [id], onDelete: Cascade)
   orderItems  OrderItem[]
   variations  ProductVariation[]
+  images      ProductImage[]     // Galeria de imagens
 
   @@map("products")
 }
 
+model ProductImage {
+  id        String   @id @default(uuid())
+  productId String
+  imageUrl  String
+  order     Int      @default(0) // Ordem de exibição
+  createdAt DateTime @default(now())
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@map("product_images")
+}
+
 model Order {
-  id              String      @id @default(uuid())
-  orderNumber     String      @unique
-  status          OrderStatus @default(PENDING)
-  userId          String
-  supplierId      String
+  id                 String       @id @default(cuid())
+  orderNumber        String       @unique
+  status             OrderStatus  @default(PENDING)
 
-  // Customer info
-  customerName    String
-  customerEmail   String?
-  customerPhone   String?
+  // Customer info - Separado conforme MVP
+  customerFirstName  String
+  customerLastName   String
+  customerEmail      String
+  customerPhone      String
 
-  // Shipping address
-  shippingStreet  String
-  shippingCity    String
-  shippingState   String
-  shippingZip     String
-  shippingCountry String      @default("Brasil")
+  // Delivery type
+  deliveryType       DeliveryType @default(DELIVERY) // DELIVERY ou PICKUP
 
-  // Order details
-  subtotal        Decimal     @db.Decimal(10, 2)
-  shipping        Decimal     @default(0) @db.Decimal(10, 2)
-  total           Decimal     @db.Decimal(10, 2)
+  // Shipping address - Detalhado conforme MVP (opcional se PICKUP)
+  shippingStreet     String?
+  shippingNumber     String?
+  shippingDistrict   String?      // Bairro
+  shippingCity       String?
+  shippingState      String?
+  shippingZip        String?
+  shippingComplement String?
 
-  notes           String?
-  trackingCode    String?
+  // Shipping calculation details
+  shippingService    String?      // Nome do serviço (PAC, SEDEX, etc)
+  shippingDays       Int?         // Prazo de entrega em dias
 
-  // Notification status
-  notificationSent Boolean    @default(false)
-  notifiedAt      DateTime?
+  // Payment info
+  paymentMethod      String?
+  paymentStatus      String?      // PENDING, PAID, FAILED
 
-  createdAt       DateTime    @default(now())
-  updatedAt       DateTime    @updatedAt
+  // Order totals
+  subtotal           Decimal  @db.Decimal(10, 2)
+  shipping           Decimal  @default(0) @db.Decimal(10, 2)
+  total              Decimal  @db.Decimal(10, 2)
 
-  user       User        @relation(fields: [userId], references: [id])
-  supplier   Supplier    @relation(fields: [supplierId], references: [id])
+  notes              String?
+
+  // Public tracking hash for customers
+  publicHash         String   @unique @default(cuid())
+
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
   items      OrderItem[]
+  shipment   Shipment?
 
   @@map("orders")
 }
 
+enum DeliveryType {
+  DELIVERY  // Entrega com frete
+  PICKUP    // Retirada no local
+}
+
 enum OrderStatus {
-  PENDING       // Aguardando aprovação
-  APPROVED      // Aprovado, aguardando envio ao fornecedor
-  SENT          // Enviado ao fornecedor
-  PROCESSING    // Fornecedor processando
-  SHIPPED       // Enviado ao cliente
-  DELIVERED     // Entregue
-  CANCELLED     // Cancelado
+  PENDING       // Aguardando aprovação do backoffice
+  APPROVED      // Aprovado, pronto para fornecedor
+  PROCESSING    // Fornecedor está processando
+  SHIPPED       // Despachado pelo fornecedor
+  DELIVERED     // Entregue ao cliente
+  CANCELED      // Cancelado
 }
 
 model OrderItem {
-  id        String   @id @default(uuid())
-  orderId   String
-  productId String
-  quantity  Int
-  price     Decimal  @db.Decimal(10, 2)
+  id           String   @id @default(cuid())
+  orderId      String
+  productId    String
+  variationId  String?
+  supplierId   String
 
-  // Variation details
-  variationId String?
-  color       String?  // Cor selecionada
-  size        String?  // Tamanho selecionado
+  // Snapshot dos dados no momento do pedido
+  name         String   // Nome do produto
+  sku          String   // SKU do produto ou variação
+  colorOrPrint String?  // Cor/Estampa
+  size         String?  // Tamanho
+  quantity     Int
+  unitPrice    Decimal  @db.Decimal(10, 2)
 
-  createdAt DateTime @default(now())
+  createdAt    DateTime @default(now())
 
-  order     Order              @relation(fields: [orderId], references: [id], onDelete: Cascade)
-  product   Product            @relation(fields: [productId], references: [id])
-  variation ProductVariation?  @relation(fields: [variationId], references: [id])
+  order      Order              @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product    Product            @relation(fields: [productId], references: [id])
+  variation  ProductVariation?  @relation(fields: [variationId], references: [id])
+  supplier   Supplier           @relation(fields: [supplierId], references: [id])
 
   @@map("order_items")
 }
@@ -180,4 +219,41 @@ model ProductVariation {
 
   @@unique([productId, color, size])
   @@map("product_variations")
+}
+
+model Shipment {
+  id           String    @id @default(cuid())
+  orderId      String    @unique
+
+  carrier      String?   // Transportadora
+  trackingCode String?   // Código de rastreio
+  proofUrl     String?   // URL do comprovante de envio
+
+  shippedAt    DateTime? // Data de despacho
+  deliveredAt  DateTime? // Data de entrega
+
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  order Order @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@map("shipments")
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+
+  entity    String   // Tipo da entidade (Order, Product, etc)
+  entityId  String   // ID da entidade
+  action    String   // Ação realizada (VIEW, UPDATE, APPROVE, etc)
+  actorId   String?  // ID do usuário que realizou a ação
+  metadata  Json?    // Dados adicionais da ação
+
+  createdAt DateTime @default(now())
+
+  actor User? @relation(fields: [actorId], references: [id])
+
+  @@index([entity, entityId])
+  @@index([actorId])
+  @@map("audit_logs")
 }

@@ -1,0 +1,1234 @@
+[
+  {
+    "originalFile": "103.png",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "103.png"
+  },
+  {
+    "originalFile": "104.png",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "104.png"
+  },
+  {
+    "originalFile": "26193_4150_0003 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_001.jpg"
+  },
+  {
+    "originalFile": "26193_4150_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "26193_4150_0003.jpg"
+  },
+  {
+    "originalFile": "41879_0217_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "41879_0217_0002.jpg"
+  },
+  {
+    "originalFile": "41879_0945_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "41879_0945_0001.jpg"
+  },
+  {
+    "originalFile": "41879_3997_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "41879_3997_0003.jpg"
+  },
+  {
+    "originalFile": "41883_0217_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "41883_0217_0002.jpg"
+  },
+  {
+    "originalFile": "41883_0218_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "41883_0218_0001.jpg"
+  },
+  {
+    "originalFile": "41883_3875_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "41883_3875_0003.jpg"
+  },
+  {
+    "originalFile": "41927_0217_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "41927_0217_0001.jpg"
+  },
+  {
+    "originalFile": "41927_0218_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "41927_0218_0003.jpg"
+  },
+  {
+    "originalFile": "47ad76f0-8c72-4ae3-97f5-897d4f5b2ac1.jpg",
+    "matchedProduct": {
+      "id": "1b75ae1b-1550-4bb5-ab4d-8cb4f0eb59a0",
+      "name": "Camisa manga longa breeze",
+      "description": "Umdois - azul marinho",
+      "sku": "UMD-CAMI-AZU-458"
+    },
+    "confidence": "high",
+    "matchReason": "Código 8 encontrado, Código 4 encontrado, Código 5 encontrado, Código 4 encontrado, Código 5 encontrado",
+    "suggestedNewName": "1b75ae1b_azul-marinho_001.jpg"
+  },
+  {
+    "originalFile": "55252_1623_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55252_1623_0001.jpg"
+  },
+  {
+    "originalFile": "55252_1623_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55252_1623_0002.jpg"
+  },
+  {
+    "originalFile": "55254_0333_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55254_0333_0003.jpg"
+  },
+  {
+    "originalFile": "55254_0333_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55254_0333_0004.jpg"
+  },
+  {
+    "originalFile": "55254_1892_0005 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_002.jpg"
+  },
+  {
+    "originalFile": "55254_1892_0005.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55254_1892_0005.jpg"
+  },
+  {
+    "originalFile": "55254_1892_0006 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_003.jpg"
+  },
+  {
+    "originalFile": "55254_1892_0006.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55254_1892_0006.jpg"
+  },
+  {
+    "originalFile": "55263_1892_0005.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55263_1892_0005.jpg"
+  },
+  {
+    "originalFile": "55263_1892_0006.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55263_1892_0006.jpg"
+  },
+  {
+    "originalFile": "55268_3948_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55268_3948_0003.jpg"
+  },
+  {
+    "originalFile": "55269_2079_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55269_2079_0003.jpg"
+  },
+  {
+    "originalFile": "55293_0134_0002 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_004.jpg"
+  },
+  {
+    "originalFile": "55293_0134_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55293_0134_0002.jpg"
+  },
+  {
+    "originalFile": "55293_1369_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55293_1369_0001.jpg"
+  },
+  {
+    "originalFile": "55305_1623_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55305_1623_0001.jpg"
+  },
+  {
+    "originalFile": "55305_1623_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55305_1623_0002.jpg"
+  },
+  {
+    "originalFile": "55381_3948_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55381_3948_0001.jpg"
+  },
+  {
+    "originalFile": "55382_0134_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55382_0134_0001.jpg"
+  },
+  {
+    "originalFile": "55382_0219_0004 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_005.jpg"
+  },
+  {
+    "originalFile": "55382_0219_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55382_0219_0004.jpg"
+  },
+  {
+    "originalFile": "55382_0959_0003 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_006.jpg"
+  },
+  {
+    "originalFile": "55382_0959_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55382_0959_0003.jpg"
+  },
+  {
+    "originalFile": "55386_0217_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55386_0217_0002.jpg"
+  },
+  {
+    "originalFile": "55386_1623_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55386_1623_0003.jpg"
+  },
+  {
+    "originalFile": "55386_1882_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55386_1882_0004.jpg"
+  },
+  {
+    "originalFile": "55388_0219_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55388_0219_0003.jpg"
+  },
+  {
+    "originalFile": "55388_1420_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55388_1420_0001.jpg"
+  },
+  {
+    "originalFile": "55395_1882_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55395_1882_0001.jpg"
+  },
+  {
+    "originalFile": "55396_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55396_0003_0002.jpg"
+  },
+  {
+    "originalFile": "55396_0333_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55396_0333_0001.jpg"
+  },
+  {
+    "originalFile": "55396_1882_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55396_1882_0003.jpg"
+  },
+  {
+    "originalFile": "55401_0219_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55401_0219_0003.jpg"
+  },
+  {
+    "originalFile": "55401_0220_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55401_0220_0004.jpg"
+  },
+  {
+    "originalFile": "55401_0333_0005.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55401_0333_0005.jpg"
+  },
+  {
+    "originalFile": "55436_1623_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55436_1623_0002.jpg"
+  },
+  {
+    "originalFile": "55456_0003_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55456_0003_0001.jpg"
+  },
+  {
+    "originalFile": "55456_1403_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55456_1403_0002.jpg"
+  },
+  {
+    "originalFile": "55456_1403_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55456_1403_0003.jpg"
+  },
+  {
+    "originalFile": "55456_1623_0005.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55456_1623_0005.jpg"
+  },
+  {
+    "originalFile": "55466_0217_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55466_0217_0001.jpg"
+  },
+  {
+    "originalFile": "55466_3997_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55466_3997_0003.jpg"
+  },
+  {
+    "originalFile": "55467_1403_0004 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_007.jpg"
+  },
+  {
+    "originalFile": "55467_1403_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55467_1403_0004.jpg"
+  },
+  {
+    "originalFile": "55467_2079_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55467_2079_0001.jpg"
+  },
+  {
+    "originalFile": "55467_2079_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55467_2079_0002.jpg"
+  },
+  {
+    "originalFile": "55469_0219_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55469_0219_0003.jpg"
+  },
+  {
+    "originalFile": "55469_3533_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55469_3533_0001.jpg"
+  },
+  {
+    "originalFile": "55469_3533_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55469_3533_0002.jpg"
+  },
+  {
+    "originalFile": "55470_1403_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55470_1403_0002.jpg"
+  },
+  {
+    "originalFile": "55473_0024_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55473_0024_0004.jpg"
+  },
+  {
+    "originalFile": "55473_1623_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55473_1623_0001.jpg"
+  },
+  {
+    "originalFile": "55473_2187_0005.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55473_2187_0005.jpg"
+  },
+  {
+    "originalFile": "55473_2729_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55473_2729_0002.jpg"
+  },
+  {
+    "originalFile": "55473_2729_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55473_2729_0003.jpg"
+  },
+  {
+    "originalFile": "55474_1623_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55474_1623_0001.jpg"
+  },
+  {
+    "originalFile": "55509_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55509_0003_0002.jpg"
+  },
+  {
+    "originalFile": "55509_0301_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55509_0301_0003.jpg"
+  },
+  {
+    "originalFile": "55516_0134_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55516_0134_0001.jpg"
+  },
+  {
+    "originalFile": "55516_0134_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55516_0134_0002.jpg"
+  },
+  {
+    "originalFile": "55530_0742_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55530_0742_0003.jpg"
+  },
+  {
+    "originalFile": "55530_1623_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55530_1623_0001.jpg"
+  },
+  {
+    "originalFile": "55530_1623_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55530_1623_0002.jpg"
+  },
+  {
+    "originalFile": "55535_1054_0001 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_008.jpg"
+  },
+  {
+    "originalFile": "55535_1054_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_1054_0001.jpg"
+  },
+  {
+    "originalFile": "55535_1054_0002 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_009.jpg"
+  },
+  {
+    "originalFile": "55535_1054_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_1054_0002.jpg"
+  },
+  {
+    "originalFile": "55535_1054_0003 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_010.jpg"
+  },
+  {
+    "originalFile": "55535_1054_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_1054_0003.jpg"
+  },
+  {
+    "originalFile": "55535_2187_0004 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_011.jpg"
+  },
+  {
+    "originalFile": "55535_2187_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_2187_0004.jpg"
+  },
+  {
+    "originalFile": "55535_2187_0005 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_012.jpg"
+  },
+  {
+    "originalFile": "55535_2187_0005.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_2187_0005.jpg"
+  },
+  {
+    "originalFile": "55535_2187_0006 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_013.jpg"
+  },
+  {
+    "originalFile": "55535_2187_0006.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_2187_0006.jpg"
+  },
+  {
+    "originalFile": "55535_3849_0007 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_014.jpg"
+  },
+  {
+    "originalFile": "55535_3849_0007.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_3849_0007.jpg"
+  },
+  {
+    "originalFile": "55535_3849_0008 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_015.jpg"
+  },
+  {
+    "originalFile": "55535_3849_0008.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_3849_0008.jpg"
+  },
+  {
+    "originalFile": "55535_3849_0009 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_016.jpg"
+  },
+  {
+    "originalFile": "55535_3849_0009.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55535_3849_0009.jpg"
+  },
+  {
+    "originalFile": "55551_0003_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55551_0003_0003.jpg"
+  },
+  {
+    "originalFile": "55551_2339_0001 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_017.jpg"
+  },
+  {
+    "originalFile": "55551_2339_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55551_2339_0001.jpg"
+  },
+  {
+    "originalFile": "55551_2339_0002 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_018.jpg"
+  },
+  {
+    "originalFile": "55551_2339_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55551_2339_0002.jpg"
+  },
+  {
+    "originalFile": "55567_0003_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55567_0003_0001.jpg"
+  },
+  {
+    "originalFile": "55567_0217_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55567_0217_0002.jpg"
+  },
+  {
+    "originalFile": "55569_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55569_0003_0002.jpg"
+  },
+  {
+    "originalFile": "55569_0219_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55569_0219_0001.jpg"
+  },
+  {
+    "originalFile": "55604_2418_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55604_2418_0001.jpg"
+  },
+  {
+    "originalFile": "55604_2418_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55604_2418_0002.jpg"
+  },
+  {
+    "originalFile": "55631_0945_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55631_0945_0001.jpg"
+  },
+  {
+    "originalFile": "55639_0003_0001 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_019.jpg"
+  },
+  {
+    "originalFile": "55639_0003_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55639_0003_0001.jpg"
+  },
+  {
+    "originalFile": "55639_0003_0002 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_020.jpg"
+  },
+  {
+    "originalFile": "55639_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55639_0003_0002.jpg"
+  },
+  {
+    "originalFile": "55641_0003_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55641_0003_0001.jpg"
+  },
+  {
+    "originalFile": "55641_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55641_0003_0002.jpg"
+  },
+  {
+    "originalFile": "55642_0003_0001 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_021.jpg"
+  },
+  {
+    "originalFile": "55642_0003_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55642_0003_0001.jpg"
+  },
+  {
+    "originalFile": "55642_0003_0002 (1).jpg",
+    "matchedProduct": {
+      "id": "2eb4c675-cd31-4fb0-bcbb-d394e94be1b2",
+      "name": "Leggin estampada",
+      "description": "Brandili - rosa com coração",
+      "sku": "BRA-LEGG-ROS-616"
+    },
+    "confidence": "high",
+    "matchReason": "Código 1 encontrado",
+    "suggestedNewName": "2eb4c675_rosa-com-coracao_022.jpg"
+  },
+  {
+    "originalFile": "55642_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55642_0003_0002.jpg"
+  },
+  {
+    "originalFile": "55643_0003_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55643_0003_0001.jpg"
+  },
+  {
+    "originalFile": "55643_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55643_0003_0002.jpg"
+  },
+  {
+    "originalFile": "55643_0003_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55643_0003_0003.jpg"
+  },
+  {
+    "originalFile": "55648_1623_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55648_1623_0001.jpg"
+  },
+  {
+    "originalFile": "55648_3777_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "55648_3777_0002.jpg"
+  },
+  {
+    "originalFile": "62fb8510-210a-4244-8d62-13188ff0a281.jpg",
+    "matchedProduct": {
+      "id": "e059da5a-437a-4efc-bf95-6fd977fa1aa9",
+      "name": "Casaco moletom bolso",
+      "description": "Yooop - preto",
+      "sku": "YOO-CASA-PRE-870"
+    },
+    "confidence": "high",
+    "matchReason": "Código 8 encontrado, Código 0 encontrado",
+    "suggestedNewName": "e059da5a_preto_001.jpg"
+  },
+  {
+    "originalFile": "71.png",
+    "matchedProduct": {
+      "id": "7b16c85b-29e3-4319-ab14-69c79ee5743a",
+      "name": "Conj. moletom cropped estrelas",
+      "description": "Brandili - calça rosa e blusa azul",
+      "sku": "BRA-CONJ-CAL-717"
+    },
+    "confidence": "high",
+    "matchReason": "Código 71 encontrado",
+    "suggestedNewName": "7b16c85b_calca-rosa-e-blusa-azul_001.png"
+  },
+  {
+    "originalFile": "72.png",
+    "matchedProduct": {
+      "id": "a9d708b1-9638-4f31-b4bb-61edc2efc6be",
+      "name": "Jardineira love",
+      "description": "Faceirinha - verde limão",
+      "sku": "FAC-JARD-VER-721"
+    },
+    "confidence": "high",
+    "matchReason": "Código 72 encontrado",
+    "suggestedNewName": "a9d708b1_verde-limao_001.png"
+  },
+  {
+    "originalFile": "80094_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80094_0003_0002.jpg"
+  },
+  {
+    "originalFile": "80094_0333_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80094_0333_0001.jpg"
+  },
+  {
+    "originalFile": "80094_0966_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80094_0966_0001.jpg"
+  },
+  {
+    "originalFile": "80094_1623_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80094_1623_0002.jpg"
+  },
+  {
+    "originalFile": "80094_2942_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80094_2942_0002.jpg"
+  },
+  {
+    "originalFile": "80124_0003_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80124_0003_0001.jpg"
+  },
+  {
+    "originalFile": "80124_0605_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80124_0605_0002.jpg"
+  },
+  {
+    "originalFile": "80124_1623_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80124_1623_0003.jpg"
+  },
+  {
+    "originalFile": "80124_1892_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80124_1892_0001.jpg"
+  },
+  {
+    "originalFile": "80124_1892_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80124_1892_0002.jpg"
+  },
+  {
+    "originalFile": "80124_2729_0007.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80124_2729_0007.jpg"
+  },
+  {
+    "originalFile": "80124_3758_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80124_3758_0004.jpg"
+  },
+  {
+    "originalFile": "80124_3865_0008.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80124_3865_0008.jpg"
+  },
+  {
+    "originalFile": "80127_0003_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80127_0003_0002.jpg"
+  },
+  {
+    "originalFile": "80127_0194_0003.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80127_0194_0003.jpg"
+  },
+  {
+    "originalFile": "80127_0219_0002.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80127_0219_0002.jpg"
+  },
+  {
+    "originalFile": "80127_1623_0004.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80127_1623_0004.jpg"
+  },
+  {
+    "originalFile": "80127_1809_0009.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80127_1809_0009.jpg"
+  },
+  {
+    "originalFile": "80127_1976_0010.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80127_1976_0010.jpg"
+  },
+  {
+    "originalFile": "80127_3997_0001.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "80127_3997_0001.jpg"
+  },
+  {
+    "originalFile": "c4d2d03d-bb8c-40c9-93d3-88d8b245ce30.jpg",
+    "matchedProduct": {
+      "id": "dae5e098-6d41-4301-80fc-422be5c360df",
+      "name": "Conjunto regata cropped",
+      "description": "Brandili - amarelo neon short rosa",
+      "sku": "BRA-CONJ-AMA-882"
+    },
+    "confidence": "high",
+    "matchReason": "Código 2 encontrado, Código 8 encontrado, Código 88 encontrado, Código 8 encontrado",
+    "suggestedNewName": "dae5e098_amarelo-neon-short-rosa_001.jpg"
+  },
+  {
+    "originalFile": "e25f49a2-fd72-4983-8f39-998b04ba1997.jpg",
+    "matchedProduct": {
+      "id": "6f80c910-d8a8-47cb-8963-e4a85d5f7922",
+      "name": "Conj. moletom estampado fem",
+      "description": "Yooop - poá",
+      "sku": "YOO-CONJ-PO-728"
+    },
+    "confidence": "high",
+    "matchReason": "Código 2 encontrado, Código 72 encontrado, Código 8 encontrado",
+    "suggestedNewName": "6f80c910_poa_001.jpg"
+  },
+  {
+    "originalFile": "product-1762972263378-721102171.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762972263378-721102171.jpg"
+  },
+  {
+    "originalFile": "product-1762972637400-500030046.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762972637400-500030046.jpg"
+  },
+  {
+    "originalFile": "product-1762972684872-529883593.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762972684872-529883593.jpg"
+  },
+  {
+    "originalFile": "product-1762972690642-14980795.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762972690642-14980795.jpg"
+  },
+  {
+    "originalFile": "product-1762972818092-915277652.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762972818092-915277652.jpg"
+  },
+  {
+    "originalFile": "product-1762972928220-203429802.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762972928220-203429802.jpg"
+  },
+  {
+    "originalFile": "product-1762973001342-924280548.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762973001342-924280548.jpg"
+  },
+  {
+    "originalFile": "product-1762973258611-901269584.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762973258611-901269584.jpg"
+  },
+  {
+    "originalFile": "product-1762973381164-502067392.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762973381164-502067392.jpg"
+  },
+  {
+    "originalFile": "product-1762973399706-675579285.jpg",
+    "matchedProduct": null,
+    "confidence": "none",
+    "matchReason": "Nenhuma correspondência encontrada",
+    "suggestedNewName": "product-1762973399706-675579285.jpg"
+  }
+]

@@ -17,7 +17,20 @@ export default function Login() {
 
     try {
       await login({ email, password });
-      navigate('/');
+
+      // Get user from localStorage after login
+      const userStr = localStorage.getItem('user');
+      if (userStr) {
+        const user = JSON.parse(userStr);
+        // Redirect based on role
+        if (user.role === 'SUPPLIER') {
+          navigate('/supplier-portal');
+        } else {
+          navigate('/dashboard');
+        }
+      } else {
+        navigate('/dashboard');
+      }
     } catch (err: any) {
       setError(err.response?.data?.error || 'Erro ao fazer login');
     } finally {

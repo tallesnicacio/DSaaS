@@ -2,10 +2,7 @@ import puppeteer from 'puppeteer';
 import { Order, Supplier, OrderItem, Product } from '@prisma/client';
 
 type OrderWithDetails = Order & {
-  items: (OrderItem & {
-    product: Product;
-  })[];
-  supplier: Supplier;
+  items: OrderItem[];
 };
 
 export const generateOrderPDF = async (order: OrderWithDetails): Promise<Buffer> => {
@@ -40,11 +37,11 @@ const generateOrderHTML = (order: OrderWithDetails): string => {
     .map(
       (item) => `
     <tr>
-      <td>${item.product.name}</td>
-      <td>${item.product.sku}</td>
+      <td>${item.name}</td>
+      <td>${item.sku}</td>
       <td style="text-align: center;">${item.quantity}</td>
-      <td style="text-align: right;">R$ ${Number(item.price).toFixed(2)}</td>
-      <td style="text-align: right;">R$ ${(Number(item.price) * item.quantity).toFixed(2)}</td>
+      <td style="text-align: right;">R$ ${Number(item.unitPrice).toFixed(2)}</td>
+      <td style="text-align: right;">R$ ${(Number(item.unitPrice) * item.quantity).toFixed(2)}</td>
     </tr>
   `
     )
@@ -115,28 +112,23 @@ const generateOrderHTML = (order: OrderWithDetails): string => {
   <div class="header">
     <h1>PEDIDO DE DROPSHIPPING</h1>
     <p>Pedido #${order.orderNumber}</p>
-  </div>
-
-  <div class="section">
-    <div class="section-title">📦 INFORMAÇÕES DO FORNECEDOR</div>
-    <p><strong>Nome:</strong> ${order.supplier.name}</p>
-    <p><strong>Email:</strong> ${order.supplier.email || 'N/A'}</p>
-    <p><strong>Telefone:</strong> ${order.supplier.phone || 'N/A'}</p>
+    <p>Data: ${new Date(order.createdAt).toLocaleDateString('pt-BR')}</p>
   </div>
 
   <div class="section">
     <div class="section-title">👤 INFORMAÇÕES DO CLIENTE</div>
-    <p><strong>Nome:</strong> ${order.customerName}</p>
+    <p><strong>Nome:</strong> ${order.customerFirstName} ${order.customerLastName}</p>
     <p><strong>Email:</strong> ${order.customerEmail || 'N/A'}</p>
     <p><strong>Telefone:</strong> ${order.customerPhone || 'N/A'}</p>
   </div>
 
   <div class="section">
     <div class="section-title">📍 ENDEREÇO DE ENTREGA</div>
-    <p>${order.shippingStreet}</p>
+    <p>${order.shippingStreet}${order.shippingNumber ? ', ' + order.shippingNumber : ''}</p>
+    <p>${order.shippingDistrict || ''}</p>
     <p>${order.shippingCity} - ${order.shippingState}</p>
     <p>CEP: ${order.shippingZip}</p>
-    <p>${order.shippingCountry}</p>
+    <p>${order.shippingComplement || ''}</p>
   </div>
 
   <div class="section">
